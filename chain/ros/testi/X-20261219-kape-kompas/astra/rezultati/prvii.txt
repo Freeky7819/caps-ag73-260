@@ -1,0 +1,5 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+I (100, 99, 63) D,D ob OD98, prečnem pragu 102 in stikih 41/41 pri 100 od 10 navzgor
+Mrež 3440164 največja cena -8701489752 uteži 20
+I z obema oddaljenima rezoma ne more biti prvi.

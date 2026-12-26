@@ -1,0 +1,27 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(101, 99, 62) M M None mrež 4500648 maksimum -114778057981
+(101, 99, 62) M B0 None mrež 2787831 maksimum -43771607991
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+  Skupni histogram, število in najnižja vsota 36253 187
+(101, 99, 62) B M None mrež 4463683 maksimum -271939702570
+  Skupni histogram, število in najnižja vsota 36253 288
+(101, 99, 62) B B0 None mrež 2769702 maksimum -165297311650
+  Skupni histogram, število in najnižja vsota 36253 20
+(101, 99, 62) B D None mrež 3163769 maksimum -78132405280
+  Skupni histogram, število in najnižja vsota 36253 268
+(101, 98, 63) B M None mrež 5028174 maksimum -72915433806
+(101, 99, 62) M D None mrež 3163717 maksimum -83764664526
+(101, 98, 63) M A None mrež 3218179 maksimum -49055304262
+  Skupni histogram, število in najnižja vsota 36253 8
+(101, 98, 63) B A None mrež 3235157 maksimum -48408575596
+Vej 9 mrež 32330860 maksimum -43771607991
+Ob vsakem G z bližnjim X ostane le M,D in nujno obstaja E.
+Pri L z bližnjim X obstaja E ali F. Pri B je nujna E in Y ni v 112.
+Ob vhodih PRVI101 mora biti X pri vsaki prvi G ali L oddaljen.

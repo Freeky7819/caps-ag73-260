@@ -1,0 +1,35 @@
+Po razmiku 73
+(112, 100, 49) D mreže 67449 maksimum -21397833545525
+(112, 99, 50) D mreže 72852 maksimum -3527394541930
+(112, 98, 51) D mreže 76936 maksimum -15235376018062
+(112, 97, 52) A mreže 82118 maksimum -14962257186678
+(112, 96, 53) A mreže 88145 maksimum -4065420689134
+(112, 95, 54) A mreže 92773 maksimum -7741891306622
+(111, 100, 50) D mreže 135536 maksimum -11641486416292
+(111, 99, 51) D mreže 146261 maksimum -11786720316811
+(111, 98, 52) D mreže 154350 maksimum -9439674378459
+(111, 97, 53) A mreže 164560 maksimum -5925323413451
+(111, 96, 54) A mreže 176358 maksimum -4607705001526
+(111, 95, 55) A mreže 185315 maksimum -4044519128427
+(110, 100, 51) D mreže 271419 maksimum -1071780040297
+(110, 99, 52) D mreže 292535 maksimum -6875840401589
+(110, 98, 53) D mreže 308219 maksimum -2614034198252
+(110, 97, 54) A mreže 328013 maksimum -1733496450506
+(110, 96, 55) A mreže 350812 maksimum -2414167051872
+(110, 95, 56) A mreže 367810 maksimum -588506031007
+(109, 100, 52) D mreže 408424 maksimum -2079375346581
+(109, 99, 53) D mreže 439577 maksimum -2170076188348
+(109, 98, 54) D mreže 462486 maksimum -634648694783
+(109, 97, 55) A mreže 491313 maksimum -532939809995
+(109, 96, 56) A mreže 524371 maksimum -48059625228
+(108, 100, 53) D mreže 634322 maksimum -597028327586
+Korak 1 novih 24 skupaj 97
+(109, 95, 57) A mreže 546583 maksimum -10999964673
+Korak 2 novih 1 skupaj 98
+Cena na vseh 36 histogramih in 7 projekcijah.
+(108, 99, 54) D mreže 681698 maksimum -78245175927
+Korak 3 novih 1 skupaj 99
+Cen 26 mrež 7550235 maksimum -10999964673
+Splošnih prepovedi 99 od tega znotraj C 95
+Preostane v C 41 največji še možen profil iz C (108, 98, 55)
+Po dodatni izločitvi prvega K ob DVA_PARA ostane 40

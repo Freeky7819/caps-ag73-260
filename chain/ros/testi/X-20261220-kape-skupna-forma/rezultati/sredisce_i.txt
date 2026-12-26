@@ -1,0 +1,3 @@
+I (100, 99, 62) vse mreže 3453384 ND 2631631
+Z označenim središčem 4419293 največja cena -2032888
+Ob NN, DN, ND2 iz prvi_i261.py je pri vsakem I ob prvem I obvezen DD.

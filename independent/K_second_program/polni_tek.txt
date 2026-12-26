@@ -1,0 +1,5 @@
+niti=8 razvoj_s=0.280546 iskanje_s=9103.144653 cpu_s=79497.981860
+Del 0/1 | shranjeno 108000 od 108905
+Proces 9120.888 s | največji RSS otroka 106444 KiB
+Deli 1/1 | bloki 108905/108905 | vsi natanko enkrat DA | odprti primeri 0 | masa 20826574395/20826574395 | priče 0
+K DOKAZANA POD H1 IN H2

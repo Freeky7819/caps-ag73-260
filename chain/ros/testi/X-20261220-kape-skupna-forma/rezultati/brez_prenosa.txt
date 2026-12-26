@@ -1,0 +1,12 @@
+Predloge brez poravnave [(322, '00010304090a0c0e1b1c1e24292a2c35'), (417, '00010304090a0c0e1b1c1e26282f333a'), (659, '00010304090a0e11171b1c1e20242728'), (720, '00010304090a0e111b1c1e24262a3145')]
+Modeli 40 6326 predloge 913 poravnave 517127
+a  predloge  pojavitve  različni_zapisi_sosednjih_nivojev
+16 748 295770 381980
+17 143 117822 110376
+18 20 100048 97011
+19 1 2781 2743
+20 1 706 792
+Ponovljeni bloki 297
+Z ohranjanjem priče [('obrati', 20), ('odprto', 0), ('pari', 94320025), ('priče', 4726555), ('vozlišča', 2159556392), ('četverice', 170191406)]
+Vedno znova [('obrati', 20), ('odprto', 0), ('pari', 94320025), ('priče', 4748362), ('vozlišča', 2437796356), ('četverice', 170191406)]
+OK

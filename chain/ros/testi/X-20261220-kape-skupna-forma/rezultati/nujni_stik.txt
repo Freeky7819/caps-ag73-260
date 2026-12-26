@@ -1,0 +1,10 @@
+Smeri 98 največ -17010 rang 1 z enico 67 -309499
+Modelov 6326 različnih histogramov 4467
+Najmanjša vsota na histogramu 72
+Najmanjša vsota na histogramu 59
+Najmanjša vsota na histogramu 110
+Najmanjša vsota na histogramu 104
+(40, 40, 21) brez stika 106325 s stikom 13669 največ -51736813
+(40, 39, 22) brez stika 115158 s stikom 6983 največ -17642163
+(40, 38, 23) brez stika 111248 s stikom 3372 največ -17595618
+OK

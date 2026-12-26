@@ -1,0 +1,8 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(100, 100, 62) M M mrež 4541188 maksimum -69688168702
+(100, 100, 62) M D mrež 3490500 maksimum -45521095115
+Mrež 8031688 maksimum -45521095115
+M,M odpade. V M,D je v Y najmanj 18 nivojev 41+.
+Pri 17 nivojih 41 je vsota presekov vsaj 2082 pri stikih do 15 pa največ 2040
+Ob HIST100 vsak H z bližnjim rezom zahteva v oddaljeni 100 vsaj 9 parov 41/41 s stikom 16+.

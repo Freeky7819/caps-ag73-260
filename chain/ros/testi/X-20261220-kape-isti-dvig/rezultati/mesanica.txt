@@ -1,0 +1,7 @@
+Mreže, skupna masa 37 11805645465935317117959054181259222028589400815275257824828105789
+Sedem enačb in vse lokalne neenačbe veljajo.
+Matrika za vse linearne kombinacije je pozitivno semidefinitna.
+(101, 101, 61) število E in F, zaokroženo na tisočinke 97,724 24,529
+(101, 100, 62) število E in F, zaokroženo na tisočinke 48,182 56,137
+Mešanica ne prestane nobene od obeh vej.
+OK

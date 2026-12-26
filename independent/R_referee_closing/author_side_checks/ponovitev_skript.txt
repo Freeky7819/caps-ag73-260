@@ -1,0 +1,76 @@
+== c_seznam
+profilov 507
+kritičnih 139
+C 136
+B 136 B0 137 B1 205 B1∩C 132 B∩C 132 zunaj C 73
+C\B1 [(100, 100, 61), (100, 99, 62), (100, 98, 63), (99, 99, 63)]
+B1 ⊂ profili True
+(105, 96, 60) v B1 True v B0 True
+(101, 97, 63) v B1 False v B0 False
+(99, 98, 64) v B1 False v B0 False
+(100, 100, 61) v B1 False v B0 False
+dovoljenih 302 max a 110
+== tabela_korakov
+6 vrh261                     novih  99 (v C  95)  skupaj  99  v C ostane  41
+7 rang261                    novih   2 (v C   2)  skupaj 101  v C ostane  39
+8 dvojni261                  novih   5 (v C   5)  skupaj 106  v C ostane  34
+9 vrh2_261                   novih  11 (v C  11)  skupaj 117  v C ostane  23
+10 vrh3_261                  novih   3 (v C   3)  skupaj 120  v C ostane  20
+12 energija261               novih   1 (v C   1)  skupaj 121  v C ostane  19
+13 vrh4_261                  novih   4 (v C   4)  skupaj 125  v C ostane  15
+16 vrh5_261                  novih   7 (v C   7)  skupaj 132  v C ostane   8
+17 vrh6_261                  novih   4 (v C   4)  skupaj 136  v C ostane   4
+18 prag105 (+B => splošno)   novih   1 (v C   0)  skupaj 137  v C ostane   4
+25 obrobje261                novih  64 (v C   0)  skupaj 201  v C ostane   4
+26 obrobje2_261              novih   4 (v C   0)  skupaj 205  v C ostane   4
+ujemanje z whole(): True
+== test_params
+d = 8 velikosti (104, 63, 6)
+   =v0:0, =h0:0, =v1:0, =h1:0, =v2:0, =h2:0, =cross:0, sp1:0, sp2:0, del1:0, del2:0, del3:0, del4:0, del5:0, del6:0, pair1:0, pair2:117936, lo:88452, hi:442260, p:3980340, q:265356, ey:2358720, ez:9828
+   enakosti vse 0: True | neenakosti vse >=0: True
+d = 11 velikosti (101, 41, 19)
+   =v0:0, =h0:0, =v1:0, =h1:0, =v2:0, =h2:0, =cross:0, sp1:0, sp2:0, del1:0, del2:0, del3:0, del4:0, del5:0, del6:0, pair1:29484, pair2:117936, lo:265356, hi:1415232, p:17513496, q:972972, ey:835380, ez:127764
+   enakosti vse 0: True | neenakosti vse >=0: True
+== test_sidro
+velikosti (48, 42, 45)
+poskus 0 vsota cen 331960356 pričakovano 331960356 ENAKO
+poskus 1 vsota cen 410947992 pričakovano 410947992 ENAKO
+poskus 2 vsota cen 360353448 pričakovano 360353448 ENAKO
+== hill_smeri
+profili smeri 112-kape Counter({(40, 36, 36): 308, (45, 45, 22): 56})
+ničelni odčitki na posebnih smereh za neničelni D: {20: 616, 11: 112}
+središče na nivoju 22 oz. 40: True
+== hill_trojni
+112-kapa: OK
+[(0, 85372), (1, 18480), (4, 138600), (5, 22176)] parov 264628
+max |M∩(M+e)| 20
+== hill_razredi
+(i) ničle p∈M na posebnih: {11: 112}
+(ii) (antipodna, ničle p−q): {(False, 20): 6160, (True, 11): 56}
+(iii) (antipodna, skupne ničle p,q): {(False, 2): 6160, (True, 11): 56}
+(iv) trojke brez antipodnega para: {'neodvisna': 221760}
+== podprostori2
+2-razsežnih podprostorov 11011 porazdelitev števila posebnih smeri, ki ga izničijo: [(2, 1540), (5, 3696), (8, 5775)]
+== popolnost
+najmanjše število sekant sloja skozi zunanjo točko v istem sloju, po velikosti sloja: {22: 1, 36: 1, 40: 1, 45: 5}
+== blizu_bloki
+zunanjih 617 število sekant po točkah {56: 1, 10: 616}
+središče [(0, 0, 0, 0, 0, 0)]
+|B_y ∩ B_z| porazdelitev [(0, 22484), (1, 6160), (4, 138600), (5, 22176)] kršitev pogoja pri 5: 0
+== preveri_identitete
+naključna kapa N = 137
+ΣV 140425 formula 140425 True
+ΣW -2271734 formula -2271734 True
+ΣL² == 729 N G: True
+729NG - kT = Σ(L-kβ)² + k(h-k)Σβ²: OK za k=0..h
+Σ_e povp n == h²: True
+Σ_e povp g == G: True
+Σ_e povp t == T: True
+== odboj_test
+(2) max |Q∩(v−Q)| za v≠... : 10
+(1) vzorec 2000 37-podmnožic: primerov z drugo 45-kapo 0
+== katalog4
+množic 6210820, različnih histogramov 36
+== katalog5
+množic 134153712, različnih histogramov 486
+== katalog6: glej dopolni.txt

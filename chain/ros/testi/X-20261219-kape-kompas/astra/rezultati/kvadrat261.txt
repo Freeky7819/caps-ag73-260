@@ -1,0 +1,11 @@
+Ob deljivosti vseh nivojev s tri v C ostane [(108, 96, 57), (105, 99, 57), (102, 99, 60), (99, 99, 63)]
+(108, 96, 57) M A mreže 30061 maksimum -7809165862104
+(105, 99, 57) M D mreže 58738 maksimum -4116460910048
+(102, 99, 60) M A mreže 106223 maksimum -432576198529
+  Histogrami 102 816 minimum 43
+(102, 99, 60) B A mreže 105232 maksimum -3778221257530
+Mrež 300254 maksimum -432576198529
+Preostane samo prvi (99, 99, 63) kar izključi PRVIK261 ob DVA_PARA.
+S=0, q neničelna, vsaj 486 smeri z vsemi tremi velikostmi neničelnimi po modulu 3
+Enakost je možna le za razcepljeni rang 2, po 243 smeri vsake neničelne vrednosti.
+S neničelna, smeri z vsemi tremi različnimi ostanki 729

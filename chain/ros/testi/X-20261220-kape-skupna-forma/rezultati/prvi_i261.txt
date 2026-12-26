@@ -1,0 +1,9 @@
+I (100, 99, 62) mreže 3453384
+NN 2237887 -363968 izključena meja -1
+DN 2798272 -2689274 izključena meja -1
+ND0 2631631 -4353948 izključena meja 90
+ND1 2631631 -12747234 izključena meja 34
+ND2 2631631 -969666 izključena meja 4
+DD0 3426503 -691715 izključena meja 21
+DDw 3426503 -4435637 izključena meja 18
+OK

@@ -1,0 +1,30 @@
+Popolni nivoji 1092 [(22, 56), (36, 616), (40, 308), (45, 112)]
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(102, 98, 62) D 4 far mrež 2917999 maksimum -766267
+(102, 98, 62) D 0 far mrež 1158727 maksimum -2888434
+(102, 98, 62) D 0 near mrež 1144977 maksimum -8049350
+(102, 98, 62) D 1 far mrež 972638 maksimum -7366703
+(102, 98, 62) D 1 near mrež 960479 maksimum -6239226
+(102, 98, 62) D 2 far mrež 972747 maksimum -8136292
+(102, 98, 62) D 2 near mrež 960586 maksimum -8964995
+(102, 98, 62) D 3 far mrež 972184 maksimum -4761089
+(102, 98, 62) D -1 far mrež 386099 maksimum -4990456
+(102, 98, 62) D -1 near mrež 381514 maksimum -1618839
+(102, 98, 62) D 4 near1 mrež 2881501 maksimum -3237308
+(102, 98, 62) D 3 near2 mrež 946207 maksimum -6858799
+(104, 95, 63) A -1 all mrež 311001 maksimum -6113360
+(104, 95, 63) A 0 all mrež 931604 maksimum -1066054
+(104, 95, 63) A 1 all mrež 763671 maksimum -5449476
+(104, 95, 63) A 2 all mrež 763316 maksimum -6186057
+(104, 95, 63) A 3 all mrež 763035 maksimum -3402685
+(104, 95, 63) A 4 all mrež 2288623 maksimum -1136885
+(106, 94, 62) A -1 all mrež 225393 maksimum -3992977
+(106, 94, 62) A 0 all mrež 676198 maksimum -7758458
+(106, 94, 62) A 1 all mrež 508254 maksimum -2919417
+(106, 94, 62) A 2 all mrež 508241 maksimum -4419035
+(106, 94, 62) A 3 all mrež 508222 maksimum -7861152
+(106, 94, 62) A 4 all mrež 1524736 maksimum -4951004
+Trije profili, vej 24 mrež 24427952 maksimum -766267
+Ob STIRI103 in ROB104 še 9 možnosti za prvo smer
+[(103, 97, 62), (101, 101, 60), (101, 100, 61), (101, 99, 62), (101, 98, 63), (100, 100, 62), (100, 99, 63), (100, 98, 64), (99, 99, 64)]

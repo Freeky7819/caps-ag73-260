@@ -1,0 +1,10 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(103, 97, 62) A -1 all mrež 337488 maksimum -9018100
+(103, 97, 62) A 0 all mrež 1012457 maksimum -1092046
+(103, 97, 62) A 2 all mrež 838447 maksimum -7881454
+(103, 97, 62) A 3 all mrež 838428 maksimum -1554801
+(103, 97, 62) A 1 all mrež 838505 maksimum -1703379
+(103, 97, 62) A 4 en mrež 2510963 maksimum -3059665
+Vej 6 mrež 6376288 maksimum -1092046
+(103, 97, 62) zahteva neodvisna U,V in v Y dva vzporedna nivoja z vsaj 42 točkami.

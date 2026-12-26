@@ -1,0 +1,11 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(101, 99, 62) D 4 all mrež 3175331 maksimum -1324595252
+(101, 99, 62) D 1 all mrež 1081863 maksimum -13483341772
+(101, 99, 62) D 2 all mrež 1061278 maksimum -40892922233
+(101, 99, 62) D 3 all mrež 1060426 maksimum -41819839155
+(101, 99, 62) D 0 all mrež 1222413 maksimum -46638617902
+(101, 99, 62) D -1 all mrež 416883 maksimum -221201965178
+Vej 6 mrež 8018194 maksimum -1324595252
+Ob PRVI101 zahteva bližnji X pri (101, 99, 62) v Y vsaj 6 smeri (41,41,17).
+Ob dodatnem vhodu DVA_PARA mora biti X pri vsakem G oddaljen.

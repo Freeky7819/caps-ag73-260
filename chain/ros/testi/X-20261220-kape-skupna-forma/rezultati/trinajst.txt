@@ -1,0 +1,17 @@
+Vsi profili 507 pri S=0 182 C50 50
+K (99, 99, 63) mreže 1164938
+NN 1 809674 -4750711
+NN skupaj 809674 maksimum -4750711
+ND 1 949547 -174406
+ND skupaj 949547 maksimum -174406
+DD12 1 1135545 -13605669
+DD12 2 22635 -15813042
+DD12 3 117 -19955439
+DD12 skupaj 1158297 maksimum -13605669
+DD14 1 1135545 -676770
+DD14 2 22635 -3000276
+DD14 3 117 -11408406
+DD14 skupaj 1158297 maksimum -676770
+13 hiperravnin, vsota presekov vsaj 1180 proti 1170
+15 hiperravnin, vsota presekov vsaj 1611 proti 1575
+OK

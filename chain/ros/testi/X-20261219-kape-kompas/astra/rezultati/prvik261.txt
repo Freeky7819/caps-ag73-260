@@ -1,0 +1,4 @@
+NN mreže 2908925 odpade po OD98 pri drugem K 0 po številu drugih K [2892480, 16358, 84, 3] največja cena -2945417741522 uteži 13
+ND mreže 3593232 odpade po OD98 pri drugem K 0 po številu drugih K [3572455, 20674, 101, 2] največja cena -572337495555 uteži 16
+DD mreže 4611616 odpade po OD98 pri drugem K 644 po številu drugih K [4583987, 26868, 117, 0] največja cena -18168311150 uteži 20
+Ob vhodih PRVIK261.md K ne more biti prvi. Za izbiro ostane 135 profilov.

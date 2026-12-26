@@ -1,0 +1,8 @@
+Možni pari dveh smeri z drugim nivojem 42+ [((43, 42, 12), (42, 42, 13)), ((42, 42, 13), (43, 42, 12)), ((42, 42, 13), (42, 42, 13))]
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(103, 97, 62) A 4 few mrež 2471812 maksimum -7500356
+(103, 97, 62) A 4 many mrež 2469567 maksimum -1659132
+Vej 2 mrež 4941379 maksimum -1659132
+Ob JEDRO97 in PLAST94 izločeno (103, 97, 62)
+Ostanejo [(101, 101, 60), (101, 100, 61), (101, 99, 62), (101, 98, 63), (100, 100, 62), (100, 99, 63), (100, 98, 64), (99, 99, 64)]

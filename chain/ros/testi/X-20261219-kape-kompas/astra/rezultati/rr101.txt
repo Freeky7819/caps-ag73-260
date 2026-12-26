@@ -1,0 +1,13 @@
+Smeri P,Q,R skupaj vsaj 15/2 torej 8
+Ob težišču v kapi vsaj 14
+Mrež 54473 izbranih 15 ostalih 54458 največja cena -36966431303
+Ob odsotnosti P,Q eden od stikov R,R [(17, 17, 16, 10), (17, 17, 16, 11), (18, 16, 16, 11), (18, 17, 15, 11), (19, 18, 13, 13)]
+Razvrstitev 17 19532 143
+Pregled RRD glave in seštevki arhiva
+a  bloki  pari  po_filtrih  vozlišča  priče  odprto
+17 286 129094096 994276 12838958 0 0
+18 40 125033275 1324441 22275009 0 0
+19 1 2595120 28607 62151 0 0
+vse 327 256722491 2347324 35176118 0 0
+Pogojno ob pravilnosti izčrpnega geometrijskega pregleda rr101.cpp.
+Ob vhodih PETRR vsaka oddaljena 101-kapa potrebuje smer (40,40,21) ali (40,39,22).

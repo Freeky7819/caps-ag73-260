@@ -1,0 +1,3 @@
+A os43.models iz X-20261220-kape-zunaj in skupaj102.base iz astra
+S os43.models iz X-20261220-kape-zunaj in skupaj102.base iz astra
+Oba vrstna reda uvozov OK

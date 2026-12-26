@@ -1,0 +1,4 @@
+Prag (102, 99, 60) v C ostane 11 prepovedi 125
+Uporabljenih projekcij 5
+(105, 96, 60) A mreže 1783951 maksimum -366933963253
+Ob (105, 96, 60) mora nastopiti profil iz C vsaj (102, 100, 59)

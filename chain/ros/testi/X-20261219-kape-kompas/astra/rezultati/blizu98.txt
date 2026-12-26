@@ -1,0 +1,24 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+  Skupni histogram, število in najnižja vsota 36253 11
+(101, 98, 63) B,D mrež 3240216 maksimum -31464830791
+  Skupni histogram, število in najnižja vsota 36253 302
+(101, 98, 63) B,izjemi mrež 3140673 maksimum -24859006070
+(101, 98, 63) M,M mrež 5066850 maksimum -15052896463
+(101, 98, 63) M,1 mrež 5059718 maksimum -167232952721
+(101, 98, 63) M,2 mrež 6262937 maksimum -55947107576
+(101, 98, 63) M,D brez E mrež 3239541 maksimum -29994157
+(101, 98, 63) M,D do praga mrež 3251962 maksimum -1927389665
+Mrež 29261897 maksimum -29994157
+Ob PRVI101 je brez E v vsaki L rez 101 oddaljen.
+Če je v L rez 101 bližnji, je vsebovan. Rez 98 je oddaljen.
+Nivojev velikosti vsaj 41 je v njem najmanj 23
+Vsota presekov vsaj 3708 parov 231 največji presek vsaj 17
+Parov s presekom vsaj 17 najmanj 3

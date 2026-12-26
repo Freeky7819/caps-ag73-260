@@ -1,0 +1,7 @@
+41 modelov pred in po preverjenih preslikavah 9033 278
+Profili 26 modeli brez dopolnitve 42 skupne celice 660 pari pred orientacijo 304629
+99 oblike 503
+99 bloki 382 pari 135529 po prvi meji 124624 vhodov in ponovitev 293460 vozlišč 259639799 prič 4869 odprto 0
+100 oblike 680
+100 bloki 500 pari 148857 po prvi meji 137316 vhodov in ponovitev 338148 vozlišč 182605759 prič 3964 odprto 0
+OK

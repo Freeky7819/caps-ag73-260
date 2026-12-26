@@ -1,0 +1,5 @@
+H (100, 100, 61) prepovedi NN zunaj C [(105, 96, 60), (109, 95, 57), (110, 95, 56), (111, 95, 55), (112, 95, 54)]
+osnovne mreže 3380992
+ND 2546276 največ -440011
+NN 2007222 označene 3423430 največ -1109667
+OK, prvi H in neničelna vsota zahtevata DD

@@ -1,0 +1,21 @@
+Sloji skozi središče in drugi dve velikosti [((22, 45, 45), 56), ((40, 36, 36), 308)]
+Vseh parov smer in zunanja točka 224588
+22 [(1, 12320), (11, 56)]
+36 [(1, 20160), (2, 25200), (3, 40320), (4, 20160), (5, 16128), (6, 5040), (10, 504)]
+40 [(1, 1120), (2, 5040), (3, 20160), (4, 20160), (5, 13104), (6, 2520), (10, 112), (20, 308)]
+45 [(5, 22176)]
+OK
+Rang 4, vozlišča pregleda devetih točk 36200
+Rang 4, 100 točk, spodnja meja 1588
+Rang 4, 62 točk, spodnja meja 1588
+O 0 oznaka 0 (101, 100, 61) vzorci 119 0 meji 9x [12351888, 2709]
+O 0 oznaka 1 (101, 100, 61) vzorci 119 0 meji 9x [2124, 35982]
+O 0 oznaka 2 (101, 99, 62) vzorci 119 0 meji 9x [160472487573, 2331]
+O 0 oznaka 3 (101, 98, 63) vzorci 119 0 meji 9x [2304, 9882]
+O 0 (101, 98, 63) mreže 2955720 oznake 2955720 največ 2x -21913606
+(3,) 2916102 -21913606
+(3, 3) 39388 -71429224
+(3, 3, 3) 230 -45530275422
+O 1 oznaka 0 (101, 100, 61) vzorci 60 0 meji 9x [44181, 3222]
+O 1 oznaka 1 (101, 100, 61) vzorci 60 0 meji 9x [2153168694, 117]
+OK

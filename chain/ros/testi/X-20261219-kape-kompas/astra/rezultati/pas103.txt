@@ -1,0 +1,18 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+  Skupni histogram, število in najnižja vsota 18 2
+(103, 96, 63) B A None mrež 2481887 maksimum -2534731246481
+(103, 96, 63) M A None mrež 2553553 maksimum -338578254943
+  Skupni histogram, število in najnižja vsota 18 9
+(103, 95, 64) B A None mrež 2535962 maksimum -791877483724
+(103, 95, 64) M A None mrež 2605303 maksimum -123022376321
+  Skupni histogram, število in najnižja vsota 18 13
+(103, 94, 65) B A None mrež 2609033 maksimum -394446226581
+(103, 94, 65) M A None mrež 2677344 maksimum -195956459300
+  Skupni histogram, število in najnižja vsota 816 169
+(102, 97, 63) B A None mrež 2878416 maksimum -1153449762137
+  Skupni histogram, število in najnižja vsota 816 157
+(102, 96, 64) B A None mrež 2994630 maksimum -1129508438066
+Vej 8 mrež 21336128 maksimum -123022376321
+Brez E odpadejo [(103, 96, 63), (103, 95, 64), (103, 94, 65)]
+Brez E mora biti pri [(102, 97, 63), (102, 96, 64)] prva vrstica v 112-kapi.

@@ -1,0 +1,44 @@
+Razmik iz VRH261 73 odprtih profilov 5
+(103, 102, 56) M M izbrisi 9 10 največ 46
+(103, 102, 56) M B izbrisi 9 11 največ 51
+(103, 102, 56) B M izbrisi 10 10 največ 52
+(103, 102, 56) B B izbrisi 10 11 največ 56
+(103, 101, 57) M M izbrisi 9 11 največ 51
+(103, 101, 57) M B izbrisi 9 12 največ 56
+(103, 101, 57) B M izbrisi 10 11 največ 56
+(102, 102, 57) M M izbrisi 10 10 največ 52
+(102, 102, 57) M B izbrisi 10 11 največ 56
+(102, 101, 58) M M izbrisi 10 11 največ 56
+  Histogrami 103 18 minimum 330
+  Histogrami 102 816 minimum 18
+(103, 102, 56) B B mreže 1980806 maksimum -3201551211458
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+  Histogrami 103 18 minimum 357
+  Histogrami 101 36253 minimum 10
+(103, 101, 57) B B mreže 2362344 maksimum -4707736735166
+  Histogrami 102 816 minimum 346
+  Histogrami 102 816 minimum 314
+(102, 102, 57) B B mreže 2420671 maksimum -3394261069520
+  Histogrami 102 816 minimum 51
+  Histogrami 101 36253 minimum 229
+(102, 101, 58) B B mreže 2882259 maksimum -9231197997366
+  Histogrami 101 36253 minimum 300
+(102, 101, 58) M B mreže 2909497 maksimum -8183366169416
+  Histogrami 102 816 minimum 345
+(101, 102, 58) M B mreže 2850662 maksimum -6203197524365
+  Histogrami 101 36253 minimum 108
+  Histogrami 101 36253 minimum 246
+(101, 101, 59) B B mreže 3377743 maksimum -1303885229090
+  Histogrami 101 36253 minimum 181
+(101, 101, 59) M B mreže 3387400 maksimum -446044442740
+(101, 101, 59) M M mreže 3393932 maksimum -8124431978710
+Pregledanih mrež 25565314 maksimum -446044442740
+V vseh smereh drugi nivo največ 100
+Izključenih 78 profilov, od tega dodatnih 5
+Z VRH261 in RANG261 skupaj 106 v C ostane 34

@@ -1,0 +1,14 @@
+(107, 100, 54) M D mreže 858690 maksimum -603116848372
+(107, 99, 55) M D mreže 922207 maksimum -1038931052098
+(106, 100, 55) M D mreže 1171454 maksimum -2069715810539
+(105, 100, 56) M D mreže 1481818 maksimum -359534591194
+Prvi del 4 splošnih prepovedi 110 preostane v C 30
+(104, 100, 57) M D mreže 1874071 maksimum -1301214942916
+(106, 99, 56) M D mreže 1255063 maksimum -566171660173
+(105, 99, 57) M D mreže 1584290 maksimum -231442938716
+(107, 98, 56) M D mreže 966391 maksimum -483447824836
+(107, 97, 57) M A mreže 1022109 maksimum -1310154530365
+(106, 98, 57) M D mreže 1314916 maksimum -965914893653
+(106, 97, 58) M A mreže 1388718 maksimum -9444940638
+Mrež 13839727 maksimum -9444940638
+Splošnih prepovedi 117 od tega v C 113 preostane 23

@@ -1,0 +1,10 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(102, 97, 63) A 4 all mrež 2913941 maksimum -115202750339
+(102, 97, 63) A 1 all mrež 972259 maksimum -15347691719
+(102, 97, 63) A 2 all mrež 971691 maksimum -234891587019
+(102, 97, 63) A 3 all mrež 974086 maksimum -250529213542
+(102, 97, 63) A 0 all mrež 1158399 maksimum -44565892876
+(102, 97, 63) A -1 all mrež 387498 maksimum -286717417346
+Vej 6 mrež 7377874 maksimum -15347691719
+Ob PAS103 in odsotnosti E odpade (102, 97, 63)

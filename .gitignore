@@ -1,0 +1,6 @@
+/_work/
+/logs/
+__pycache__/
+*.exe
+.build/
+/REPRODUCTION_SUMMARY.txt

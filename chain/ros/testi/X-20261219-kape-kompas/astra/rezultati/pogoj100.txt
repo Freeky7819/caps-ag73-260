@@ -1,0 +1,25 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(101, 100, 61) M M None mrež 4049044 maksimum -2723543
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+  Skupni histogram, število in najnižja vsota 36253 6
+(101, 100, 61) B M None mrež 4014183 maksimum -5201529
+(101, 100, 61) M B0 None mrež 2561321 maksimum -9271217
+  Skupni histogram, število in najnižja vsota 36253 267
+(101, 100, 61) B B0 None mrež 2543753 maksimum -4870112
+  Skupni histogram, število in najnižja vsota 36253 8
+(101, 100, 61) B D None mrež 3108494 maksimum -3121660
+(101, 100, 61) D 4 all mrež 3028684 maksimum -894210806
+(101, 100, 61) D 1 all mrež 1009526 maksimum -2223472
+(101, 100, 61) D 2 all mrež 1010704 maksimum -9030307
+(101, 100, 61) D 3 all mrež 1009604 maksimum -2561560
+(101, 100, 61) D 0 all mrež 1165196 maksimum -6028216
+(101, 100, 61) D -1 all mrež 388782 maksimum -5460098
+Vej 11 mrež 23889291 maksimum -2223472
+Ob DVOJNI97 ima pri (101, 100, 61) X nujno vse preseke s 112-kapami do 83.

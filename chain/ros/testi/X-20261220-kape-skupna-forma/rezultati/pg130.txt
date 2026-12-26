@@ -1,0 +1,5 @@
+Hill, število neničelnih razlik po večkratnosti [(1, 112), (20, 616)]
+Vsota polinoma -683100
+Največja vsota vrednosti kvadratne forme 486
+Razporeditve 1909 največja cena -162 pojavitev vrha 6
+OK

@@ -1,0 +1,3 @@
+blokov 108905 skupin 23538 parov 5656565751 primerov 15375182057 masa 20826574395 tabel 361 najmanj primerov na tabelo 72800
+vsote: domene vozlišča listi razdalje izčrpne priče [9460884369, 24708349366, 27206286, 27206286, 0, 0]
+vzorec za ponovitev 320 delež vozlišč 0.0089

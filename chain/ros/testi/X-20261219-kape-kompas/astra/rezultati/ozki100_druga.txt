@@ -1,0 +1,18 @@
+Razred, bloki, pari leg, po prvih mejah, vozlišča, s pričo, odprto
+16 2128 92242840 92237174 13031410760 45820784 0
+15 250 220158210 220157962 225999924 98607 0
+10 1012 77632382 77458122 77596131 618 0
+41 modelov pred in po preverjenih preslikavah 9033 278
+Ponovljeno 5 vse vrstice
+5 216 3492018856 55333970 55333970 0 0
+Counter({0: 8226, 1: 198})
+41 modelov pred in po preverjenih preslikavah 9033 278
+Counter({(1, 20, 20): 23, (5, 18, 18): 13, (6, 18, 17): 10, (6, 19, 16): 3, (6, 20, 15): 2, (5, 20, 16): 1, (5, 19, 17): 1})
+Counter({(6, 18, 18): 4, (6, 20, 16): 3})
+Ponovljeno r vse vrstice
+r 30 170100 4 4 0 0
+Vse 3636 3882222388 445187232 13390340789 45920009 0
+Pogojno ob popolnosti in pravilnosti neponovljenih pregledov.
+Smeri z nivojem 41 največ 1. Takšnih nivojev največ 2
+Ob OD98 nivojev 41+ največ 3
+Ob STIKH v vsakem H obe 100-kapi oddaljeni.

@@ -1,0 +1,6 @@
+Model 96 smeri 42/42 8 histogram [((32, 32, 32), 78), ((34, 34, 28), 96), ((36, 30, 30), 104), ((38, 29, 29), 48), ((40, 28, 28), 12), ((40, 40, 16), 18), ((42, 42, 12), 8)]
+V 45-kapi nivojev velikosti 9 55 največji presek dveh 2
+Pari osi po velikosti preseka [(18, 16), (20, 90)]
+Dopolnitve z afino preslikavo v model [(18, 8), (20, 3)]
+Pri 96 točkah so možna le števila označenih smeri do 2 ali 8
+Pri vsaj treh je model do afine ekvivalence enoličen in vsota točk nič.

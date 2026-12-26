@@ -1,0 +1,16 @@
+Ob največjem profilu iz C do vključno (100,99,62)
+Vrsta M prag (100, 99, 62) prepovedanih 134
+(101, 97, 63) M A mreže 3377712 maksimum -381442263077
+Vrsta B prag (100, 100, 61) prepovedanih 133
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+  Histogrami 101 36253 minimum 346
+(101, 97, 63) B A mreže 3391292 maksimum -331732806997
+Skupaj mrež 6769004 maksimum -331732806997
+Ob (101,97,63) mora biti v C vsaj (100,100,61).
+Če je 101 z eno izjemo, mora biti v C vsaj (101,98,62).

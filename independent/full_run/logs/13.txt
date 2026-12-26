@@ -1,0 +1,2 @@
+Pri (20,20,1) 198 postavitev. Skupaj histogramov 44
+{41: 44, 42: 4}

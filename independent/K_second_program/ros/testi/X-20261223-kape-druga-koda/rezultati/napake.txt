@@ -1,0 +1,9 @@
+1. napačen predznak tretje točke → NEODLOČENO | Dopolnilo para
+2. napačna fiksna celica med S0 in S1 → NEODLOČENO | Povezava vogalov
+3. enak predznak obeh strigov v plasteh → NEODLOČENO | Invarianca striga
+4. izpust zamenjave ob enakosti → NEODLOČENO | Razrez 242 × 3 se ne ujema
+5. izgubljen avtomorfizem → NEODLOČENO | Drugo štetje avtomorfizmov
+6. izguba veje pri natančni kvoti → NEODLOČENO | Manjkajoča pozitivna priča
+7. napačen rob za d=83 → NEODLOČENO | Filter oddaljenosti je sprejel podkapo H
+8. dvojna teža orientacije → NEODLOČENO | Razvita masa
+Zaznanih 8/8

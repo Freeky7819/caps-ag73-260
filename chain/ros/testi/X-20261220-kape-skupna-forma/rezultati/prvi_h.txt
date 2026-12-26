@@ -1,0 +1,19 @@
+Sloji skozi središče in drugi dve velikosti [((22, 45, 45), 56), ((40, 36, 36), 308)]
+Vseh parov smer in zunanja točka 224588
+22 [(1, 12320), (11, 56)]
+36 [(1, 20160), (2, 25200), (3, 40320), (4, 20160), (5, 16128), (6, 5040), (10, 504)]
+40 [(1, 1120), (2, 5040), (3, 20160), (4, 20160), (5, 13104), (6, 2520), (10, 112), (20, 308)]
+45 [(5, 22176)]
+OK
+Rang 4, vozlišča pregleda devetih točk 36200
+Rang 4, 100 točk, spodnja meja 1588
+Rang 4, 62 točk, spodnja meja 1588
+Spodnja meja 9x 1989
+Pogledov H 1 mrež 3708694 najvišja negativna cena -6571725
+Pogledov H 2 mrež 21654 najvišja negativna cena -8263686
+Pogledov H 3 mrež 58 najvišja negativna cena -245293451328
+Nenegativna cena, prečno ((106, 96, 60),) mrež 10
+Nenegativna cena, prečno ((108, 96, 58),) mrež 8
+Nenegativna cena, prečno ((111, 95, 56),) mrež 4
+Ob vhodih PRVI_H.md je prvi H izključen.
+OK

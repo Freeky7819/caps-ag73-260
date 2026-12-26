@@ -1,0 +1,36 @@
+41 modelov pred in po preverjenih preslikavah 9033 278
+45 1
+44 1
+43 4
+42 30
+41 278
+Blok 0 od 481
+Blok 20 od 481
+Blok 40 od 481
+Blok 60 od 481
+Blok 80 od 481
+Blok 100 od 481
+Blok 120 od 481
+Blok 140 od 481
+Blok 160 od 481
+Blok 180 od 481
+Blok 200 od 481
+Blok 220 od 481
+Blok 240 od 481
+Blok 260 od 481
+Blok 280 od 481
+Blok 300 od 481
+Blok 320 od 481
+Blok 340 od 481
+Blok 360 od 481
+Blok 380 od 481
+Blok 400 od 481
+Blok 420 od 481
+Blok 440 od 481
+Blok 460 od 481
+Blok 480 od 481
+42 65006190 65005480 2304797179 13802418 0
+43 6936282 6936269 201826142 1467175 0
+44 480958 480956 11010814 102293 0
+45 16104 16104 284129 3444 0
+PASS

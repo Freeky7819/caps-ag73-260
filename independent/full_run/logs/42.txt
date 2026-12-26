@@ -1,0 +1,21 @@
+Štirje primeri pri 101, velikosti nadkap [[103], [103, 103], [103, 103, 103, 103], [103, 103, 112]]
+Presek popolnih 103 iz različnih komponent 97
+Na posamezno 112-kapo 616 komponent po 1024 oglišč, skupaj 630784
+Cikličnih tipov na M 16
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+Z enim dodatkom po n, dvojnih izbrisih in številu razredov [[101, 0, 33384], [101, 1, 3734], [101, 2, 109], [102, 0, 800], [102, 1, 53], [103, 0, 18]]
+n ena dve tri štiri skupaj
+101 6508613015 4534 53 109 6508617711
+102 702086429 71 0 0 702086500
+103 68208975 0 0 0 68208975
+104 5916660 0 0 0 5916660
+105 453818 0 0 0 453818
+106 30818 0 0 0 30818
+107 1882 0 0 0 1882
+108 132 0 0 0 132
+109 12 0 0 0 12
+110 3 0 0 0 3
+111 1 0 0 0 1
+112 1 0 0 0 1
+Ob STIKPQR, PRESEK in grupi iz BLIZU. Največ nadkap pri 101 je 4

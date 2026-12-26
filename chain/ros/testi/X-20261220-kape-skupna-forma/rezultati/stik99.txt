@@ -1,0 +1,5 @@
+Razred 15 blokov 250 od 250 obseg 0 250
+Pari, prešli, vozlišča, oznake, s pričo, odprto 220158210 15566713 147999676 24317643 660 0
+Razred 16h blokov 945 od 2128 obseg 1183 2128
+Pari, prešli, vozlišča, oznake, s pričo, odprto 38743196 38737674 34813342896 200380770 5799 0
+Le kontrola arhiva. Pregled pri 16 do 20 je delen.

@@ -1,0 +1,11 @@
+A os43.models iz X-20261220-kape-zunaj in skupaj102.base iz astra
+S os43.models iz X-20261220-kape-zunaj in skupaj102.base iz astra
+Oba vrstna reda uvozov OK
+stik40_astra.py 11 ujemanje True
+Nujen je stik dveh 40-kap v vsaj 16 točkah.
+skupaj102.py 8 ujemanje True
+Pod pogoji v SKUPAJ102.md je nujna ena od 64 navedenih mrež.
+petqq.py 7 ujemanje True
+(19, 18, 14, 13)
+polni40.py 3 ujemanje True
+Pod pogoji v POLNI40.md se v smeri P do 45 dopolni največ 1 od dveh slojev velikosti 40.

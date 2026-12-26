@@ -1,0 +1,6 @@
+41 modelov pred in po preverjenih preslikavah 9033 278
+Profili 26 modeli brez dopolnitve 42 skupne celice 660
+n oblike bloki pari začetki vozlišča priče
+99 503 382 135529 293460 259639799 4869
+100 680 500 148857 338148 182605759 3964
+OK

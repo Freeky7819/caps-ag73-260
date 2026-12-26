@@ -1,0 +1,29 @@
+primitivni polinom (koef. od x^0): [2, 0, 0, 0, 0, 1, 1]
+orbite, ki so same kape: 52
+najdena kapa velikosti 56 is_cap True
+|M| = 112
+trojice z vsoto 0: 0
+porazdelitev |M∩(M+e)| po 728 vektorjih e: [(1, 112), (20, 616)]
+porazdelitev n(p) za 617 točk zunaj M: [(10, 616), (56, 1)]
+|G| = 80640
+število orbit G na 616 neničelnih zunanjih točkah: 2
+orbite G (predstavnik, velikost): [(1, 504), (9, 112)]
+  |Stab(1)| = 160
+  orbit stabilizatorja na ostalih točkah: 20
+  |Stab(9)| = 720
+  orbit stabilizatorja na ostalih točkah: 8
+skupaj fiksiranih parov: 28
+(fiksiranih parov: 28, vozlišč: 20)
+a=3 L=20 : število A z tau<=L: 675
+  tau=18 : 18
+  tau=19 : 58
+  tau=20 : 599
+(fiksiranih parov: 28, vozlišč: 6439)
+a=7 L=24 : število A z tau<=L: 84
+  tau=24 : 84
+(fiksiranih parov: 28, vozlišč: 984)
+a=9 L=23 : število A z tau<=L: 0
+
+real	1m26.821s
+user	1m25.950s
+sys	0m0.523s

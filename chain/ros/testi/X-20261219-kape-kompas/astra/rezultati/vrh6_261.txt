@@ -1,0 +1,97 @@
+Kapa 9 pari po projekcijah [0, 1, 1, 1] skupaj 3
+Dve bijekciji, normirane permutacije s kapo 9216 najmanj parov 6
+Najmanjše število singularnih parov pri devetih točkah 3
+n L pri +36 L pri +54
+55 1552 1552
+56 1456 1456
+57 1494 1548
+58 1504 1504
+59 1540 1594
+60 1548 1548
+61 1582 1636
+62 1588 1588
+63 1512 1512
+64 1408 1408
+95 1468 1522
+96 1440 1440
+97 1438 1492
+98 1408 1408
+99 1512 1512
+100 1588 1588
+101 1582 1636
+102 1548 1548
+103 1540 1594
+104 1504 1504
+105 1494 1548
+106 1456 1456
+  Histogrami 103 18 minimum 342
+(103, 97, 61) B A mreže 2480964 maksimum -1322101021444
+  Histogrami 102 816 minimum 289
+(102, 97, 62) B A mreže 2989575 maksimum -632728592420
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+  Histogrami 101 36253 minimum 8
+(101, 99, 61) B D mreže 3219004 maksimum -1453082224354
+  Histogrami 101 36253 minimum 341
+(101, 98, 62) B D mreže 3324887 maksimum -1494732294805
+Profil (103, 97, 61) predhodnih 132
+(103, 97, 61) M A mreže 2513121 maksimum -583192092382
+Profil (102, 97, 62) predhodnih 133
+  Rang, oznaka 4
+  Forma (0, 1, 0) minimum 34
+  Forma (0, 1, 2) minimum 268
+(102, 97, 62) M A mreže 2989547 maksimum -47016701092
+  Rang, oznaka -1
+  Forma (0, 0, 1) minimum 992
+  Forma (0, 1, 0) minimum 86
+  Forma (0, 1, 1) minimum 38
+  Forma (1, 0, 0) minimum 356
+  Forma (1, 0, 1) minimum 300
+  Forma (1, 0, 2) minimum 120
+  Forma (1, 1, 1) minimum 198
+  Forma (1, 2, 0) minimum 246
+  Forma (1, 2, 2) minimum 262
+(102, 97, 62) M A mreže 396875 maksimum -1174665126504
+  Rang, oznaka 0
+  Forma (0, 0, 1) minimum 234
+  Forma (0, 1, 0) minimum 174
+  Forma (1, 0, 0) minimum 10264
+  Forma (1, 1, 0) minimum 240
+  Forma (1, 1, 1) minimum 150
+  Forma (1, 2, 2) minimum 258
+(102, 97, 62) M A mreže 1190578 maksimum -187441239613
+  Rang, oznaka 1
+  Forma (0, 0, 1) minimum 1008
+  Forma (0, 1, 0) minimum 234
+  Forma (0, 1, 1) minimum 172
+  Forma (1, 1, 1) minimum 286
+  Forma (1, 2, 2) minimum 358
+(102, 97, 62) M A mreže 996536 maksimum -1172830020484
+  Rang, oznaka 2
+  Forma (0, 1, 0) minimum 10
+  Forma (1, 1, 1) minimum 125
+(102, 97, 62) M A mreže 996515 maksimum -618792445556
+  Rang, oznaka 3
+  Forma (0, 1, 0) minimum 102
+  Forma (1, 0, 2) minimum 305
+  Forma (1, 2, 1) minimum 16
+(102, 97, 62) M A mreže 996543 maksimum -570394848953
+Profil (101, 99, 61) predhodnih 134
+(101, 99, 61) M D mreže 3191767 maksimum -1837329055859
+Profil (101, 98, 62) predhodnih 135
+(101, 98, 62) M D mreže 3279791 maksimum -1046484048803
+  Forma (0, 1, 0) minimum 360
+  Forma (0, 1, 2) minimum 194
+  Forma (1, 0, 1) minimum 304
+  Forma (1, 1, 0) minimum 349
+  Forma (1, 2, 2) minimum 2982
+(101, 98, 62) M D mreže 3279791 maksimum -231107631875
+Mrež s ponovitvami 31845494 maksimum -47016701092
+Splošnih prepovedi 136 od tega v C 132 preostane 4
+Preostali v C [(100, 100, 61), (100, 99, 62), (100, 98, 63), (99, 99, 63)]
+Največji preostali v C (100, 100, 61)

@@ -1,0 +1,22 @@
+KONEC a=14 L=28 orb=0 par=(8,16) : število A z tau<=L: 0  vozlišč: 19292
+KONEC a=14 L=28 orb=1 par=(0,1) : število A z tau<=L: 0  vozlišč: 2158
+KONEC a=14 L=28 orb=2 par=(8,30) : število A z tau<=L: 0  vozlišč: 6109
+KONEC a=14 L=28 orb=3 par=(0,17) : število A z tau<=L: 0  vozlišč: 6931
+KONEC a=14 L=28 orb=4 par=(0,24) : število A z tau<=L: 0  vozlišč: 3939
+KONEC a=14 L=28 orb=5 par=(0,8) : število A z tau<=L: 0  vozlišč: 6654
+KONEC a=14 L=28 orb=6 par=(0,81) : število A z tau<=L: 0  vozlišč: 5824
+KONEC a=14 L=28 orb=7 par=(0,41) : število A z tau<=L: 0  vozlišč: 25365
+KONEC a=14 L=28 orb=8 par=(0,10) : število A z tau<=L: 0  vozlišč: 20576
+KONEC a=14 L=28 orb=9 par=(0,74) : število A z tau<=L: 0  vozlišč: 18088
+KONEC a=14 L=28 orb=10 par=(0,12) : število A z tau<=L: 0  vozlišč: 14128
+KONEC a=14 L=28 orb=11 par=(0,2) : število A z tau<=L: 0  vozlišč: 9265
+KONEC a=14 L=28 orb=12 par=(0,42) : število A z tau<=L: 0  vozlišč: 1982
+KONEC a=14 L=28 orb=13 par=(0,9) : število A z tau<=L: 0  vozlišč: 108
+KONEC a=14 L=28 orb=14 par=(0,73) : število A z tau<=L: 0  vozlišč: 3
+KONEC a=14 L=28 orb=15 par=(8,12) : število A z tau<=L: 0  vozlišč: 3487
+KONEC a=14 L=28 orb=16 par=(0,16) : število A z tau<=L: 0  vozlišč: 79
+KONEC a=14 L=28 orb=17 par=(0,11) : število A z tau<=L: 0  vozlišč: 1182
+KONEC a=14 L=28 orb=18 par=(0,72) : število A z tau<=L: 0  vozlišč: 6
+KONEC a=14 L=28 orb=19 par=(0,82) : število A z tau<=L: 0  vozlišč: 184
+KONEC a=14 L=28 orb=20 par=(0,3) : število A z tau<=L: 0  vozlišč: 1
+== a=14 L=28: končanih orbit 21/21, skupaj A = 0

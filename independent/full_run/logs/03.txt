@@ -1,0 +1,5 @@
+Prvotnih kritičnih profilov 18
+(16, 16, 8) mrež 4826 največja cena -416509616
+(20, 15, 5) mrež 2461 največja cena -10744708830
+V vsaki 40-kapi je vsaj eden od 16 profilov [(20, 20, 0), (20, 19, 1), (20, 18, 2), (20, 17, 3), (20, 16, 4), (19, 19, 2), (19, 18, 3), (19, 17, 4), (19, 16, 5), (19, 15, 6), (18, 18, 4), (18, 17, 5), (18, 16, 6), (18, 15, 7), (17, 17, 6), (17, 16, 7)]
+Prvi nivo vsaj 17 drugi vsaj 15 tretji največ 7

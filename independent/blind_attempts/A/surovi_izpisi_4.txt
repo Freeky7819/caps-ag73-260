@@ -1,0 +1,81 @@
+### SEJA 4 — surovi izpisi
+## prenos dodatnih datotek arXiv:2206.09719v1/anc (curl, HTTP 200)
+total 6576
+drwxr-xr-x 2 root root    4096 Dec 24 10:37 .
+drwxr-xr-x 3 root root    4096 Dec 24 10:37 ..
+-rw-r--r-- 1 root root 3207818 Dec 24 10:37 ChecksForCompletenessOfLists.xlsx
+-rw-r--r-- 1 root root   11625 Dec 24 10:37 Dim5_41_170717_SetDim5Cap43_9And8_ExclPtCounts_Data.txt
+-rw-r--r-- 1 root root   12441 Dec 24 10:37 Dim5_41_170816_SetDim5Cap43_9And8_ExclPtCounts_Data.txt
+-rw-r--r-- 1 root root 1038667 Dec 24 10:37 Dim5_41_180617_SetDim5Cap43_9And8_ExclPtCounts_Data.txt
+-rw-r--r-- 1 root root  878638 Dec 24 10:37 Dim5_41_180716_SetDim5Cap43_9And8_ExclPtCounts_Data.txt
+-rw-r--r-- 1 root root    8555 Dec 24 10:37 Dim5_41_190517_SetDim5Cap43_9General_ExclPtCounts_Data.txt
+-rw-r--r-- 1 root root   26378 Dec 24 10:37 Dim5_41_190616_SetDim5Cap43_9General_ExclPtCounts_Data.txt
+-rw-r--r-- 1 root root    6349 Dec 24 10:37 Dim5_41_200417_SetDim5Cap43_9General_ExclPtCounts_Data.txt
+-rw-r--r-- 1 root root   75244 Dec 24 10:37 Dim5_41_200516_SetDim5Cap43_9General_ExclPtCounts_Data.txt
+-rw-r--r-- 1 root root   49600 Dec 24 10:37 Dim5_41_CapsFound.txt
+-rw-r--r-- 1 root root   13968 Dec 24 10:37 Dim5_41_CapsFoundArguments.txt
+-rw-r--r-- 1 root root  437969 Dec 24 10:37 SearchDoublesSymmetriesData.txt
+-rw-r--r-- 1 root root  469657 Dec 24 10:37 SearchDoublesSymmetriesData_02.txt
+-rw-r--r-- 1 root root  104498 Dec 24 10:37 SearchDoublesSymmetriesData_03.txt
+-rw-r--r-- 1 root root   34528 Dec 24 10:37 SetDim5Cap43_8cu_ListOfCaps.xlsx
+-rw-r--r-- 1 root root   53737 Dec 24 10:37 SetDim5Cap43_8sa_ListOfCaps.xlsx
+-rw-r--r-- 1 root root  210918 Dec 24 10:37 SetDim5Cap43_8sc_ListOfCaps.xlsx
+-rw-r--r-- 1 root root   40736 Dec 24 10:37 SetDim5Cap43_9asifsa_ListOfCaps.xlsx
+-rw-r--r-- 1 root root    1181 Dec 24 10:37 list.txt
+## sha256
+2049fc4031f0ac00b0d9e86e6f42683112fb51ff47d31d0611a528be4dd0e5b3  /home/claude/dl/anc/ChecksForCompletenessOfLists.xlsx
+c5f131d8ee480ec770147c84288a9686950705c2bfca51815d0a189cfb101296  /home/claude/dl/anc/Dim5_41_170717_SetDim5Cap43_9And8_ExclPtCounts_Data.txt
+18dbad7309bf6137a2b2446538c6b219980beb206ce128306dd1075d586e08bc  /home/claude/dl/anc/Dim5_41_170816_SetDim5Cap43_9And8_ExclPtCounts_Data.txt
+55e3a7eb2980c10096f38199e7834631d711a296a14826903afd7fc7e474641a  /home/claude/dl/anc/Dim5_41_180617_SetDim5Cap43_9And8_ExclPtCounts_Data.txt
+fadaa04086ca80c94a4614e312cb94ff21eea81a142320e8e8d635133adaaedc  /home/claude/dl/anc/Dim5_41_180716_SetDim5Cap43_9And8_ExclPtCounts_Data.txt
+144082f7303b9c17087229225593ddb8b4a5ec559a2c8e997cef5893b4324244  /home/claude/dl/anc/Dim5_41_190517_SetDim5Cap43_9General_ExclPtCounts_Data.txt
+090b0c88fde96cf876599944e3fce4396dbbed3011de9decf0eadcf1f807ca77  /home/claude/dl/anc/Dim5_41_190616_SetDim5Cap43_9General_ExclPtCounts_Data.txt
+3c17d5fa36220d5f0b589c516a8f36ebf845cbb376f1f87f97119da8e7734f77  /home/claude/dl/anc/Dim5_41_200417_SetDim5Cap43_9General_ExclPtCounts_Data.txt
+917a5f5293116a3f347170a34e59f8bf86e1ca3207d0c3d7e1797ec16b9368c5  /home/claude/dl/anc/Dim5_41_200516_SetDim5Cap43_9General_ExclPtCounts_Data.txt
+1c5cb579719cf5f6560837e70558b8f207b6d2b6d8d5931c5a56355d58711e86  /home/claude/dl/anc/Dim5_41_CapsFound.txt
+c3dd139f7fbe0dcf0208256499b82ef6d05f1af4e683a4230ec90550e74f2224  /home/claude/dl/anc/Dim5_41_CapsFoundArguments.txt
+13eff664fdca76fb45da3a50cfc489e6486b906fc001dad84ce9d2367e75f759  /home/claude/dl/anc/SearchDoublesSymmetriesData.txt
+00f350ca78e3176c54254bbd7439ed778f075d8228a5e579abc86bfa6596735e  /home/claude/dl/anc/SearchDoublesSymmetriesData_02.txt
+44d2551948e0c4db449792154e301fdb22d2721347d0ec2abeafc69886911e90  /home/claude/dl/anc/SearchDoublesSymmetriesData_03.txt
+7c44f6ae29c2b9621583712f4b8f9f55edbb291878bb7f26f47a241d04d1d74a  /home/claude/dl/anc/SetDim5Cap43_8cu_ListOfCaps.xlsx
+93567acccba3a8cb298e96e33ff57bb3df44b1e24a6d2bc0f12636dd105c2da6  /home/claude/dl/anc/SetDim5Cap43_8sa_ListOfCaps.xlsx
+e0f400de5dbf75001448a825afc39a440b98f934615cb9a6e948081430b01acf  /home/claude/dl/anc/SetDim5Cap43_8sc_ListOfCaps.xlsx
+d445499dcb199873705940026b798363d1820edc79c1e5c6003245a0a01bdd35  /home/claude/dl/anc/SetDim5Cap43_9asifsa_ListOfCaps.xlsx
+05b44afea784a7367a6e908be5ef766763c81c298f7d35c34055783df438e046  /home/claude/dl/anc/list.txt
+## začetek Dim5_41_CapsFound.txt
+9,2,9;1,0,4;8,4,4:
+144 cap configurations found; the configuration with (t1,t2,r,m) = (0,0,0,0) is
+0	0	0	0	929	929	918	981C	-	4,5,7,8	1,2,3,6	4,5,7,8
+
+9,2,9;1,1,3;8,4,4:
+576 cap configurations found; the configurations with (t1,t2,r,m) = (0,0,0,0) are
+0	0	0	0	929	929	918	981C	18	4,5,7,8	(3 of 1,2,3,6)	4,5,7,8
+
+9,2,9;6,4,6;3,0,2:
+432 cap configurations found; the configurations with (t1,t2,r,m) = (0,0,0,0) are
+0	0	0	0	929	929	963	963B	1,2,19,20	-	4,5,7,8,10,11	(2 of 3,6,9)
+
+## začetek Dim5_41_CapsFoundArguments.txt
+We write +, x, |, -, ., and o for, respectively, the following configurations
+(in which * indicates a non-cap point and . indicates a cap point).
+*.* .*. *.* *** *** ***
+.*. *** *** .*. *.* ***
+*.* .*. *.* *** *** ***
+
+9,2,9;1,0,4;8,4,4:
+144 cap configurations found; the configuration with (t1,t2,r,m) = (0,0,0,0) is
+0	0	0	0	929	929	918	981C	-	4,5,7,8	1,2,3,6	4,5,7,8
+and that is the cap
++.x o+o oxo
+.o. ooo oxo
+x.+ oo. xox
+which can be obtained from
++.x o+o oxo
+.o. .oo oxo
+x.+ oo. xox
+by removing a cap point, and we have
++.x o+o oxo    +.x oo. oxo    .+. ooo xox
+.o. .oo oxo == .o. o+o xox == xox .+. ooo == (triangle-686).
+x.+ oo. xox    x.+ .oo oxo    .+. ooo xox
+Starting with the first 5-dimensional cap above,
+## fsearch: teki s ciljem 8, 9, 10 in omejitvijo 300 s so bili prekinjeni (Terminated), brez rezultata

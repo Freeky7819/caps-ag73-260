@@ -1,0 +1,14 @@
+Smeri 98 največ -17010 rang 1 z enico 67 -309499
+Modelov 6326 različnih histogramov 4467
+Označenih primerov na tabelo 1537218
+Spodnja vsota na vseh modelih in vektorjih 62
+Spodnja vsota na vseh modelih in vektorjih 61
+Spodnja vsota na vseh modelih in vektorjih 111
+Spodnja vsota na vseh modelih in vektorjih 74
+(40, 40, 21) brez izbire 56634 z izbiro 533 največ -36571269
+P 185 šestork
+(40, 39, 22) brez izbire 57790 z izbiro 314 največ -25689445
+(40, 38, 23) brez izbire 54457 z izbiro 16 največ -3684780
+QR 176 šestork
+Zveza 361 skupin 76
+OK

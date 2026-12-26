@@ -1,0 +1,2 @@
+Parov 1905024 zrcalnih 22 vozlišč 91862985
+Do šest izbrisov, meja 7 + e za nezrcalne pare. PASS

@@ -1,0 +1,13 @@
+16.2.0
+x86_64-w64-mingw32
+Zrcalni 22 drugi 1905002
+Vozlišča 444531020 [1905002, 239604602, 200526975, 2484144, 9321, 963, 13, 0, 0]
+OK
+osem_std arhiv enak v 549 s
+41 modelov pred in po preverjenih preslikavah 9033 278
+Profili 26 modeli brez dopolnitve 42 skupne celice 660
+n oblike bloki pari začetki vozlišča priče
+99 503 382 135529 293460 259639799 4869
+100 680 500 148857 338148 182605759 3964
+OK
+dva_std arhiv enak v 62 s

@@ -1,0 +1,15 @@
+  Forma (0, 0, 1) minimum 100
+  Forma (0, 1, 0) minimum 4090494976
+  Forma (0, 1, 2) minimum 1551892480
+  Forma (1, 0, 0) minimum 2954887168
+  Forma (1, 0, 2) minimum 344
+  Forma (1, 2, 0) minimum 260
+  Forma (0, 1, 0) minimum 192
+  Forma (0, 1, 2) minimum 0
+  Forma (1, 0, 0) minimum 288
+  Forma (1, 0, 2) minimum 8519680
+  Forma (1, 2, 0) minimum 184
+  Forma (1, 2, 2) minimum 2228224
+S≠0 h 1 2 mrež 2979130 maksimum -8813390883647833058544
+S≠0 h 15 1093 mrež 2979130 maksimum -18439607326255653295125
+Število smeri H pri neničelni vsoti je med 3 in 14.

@@ -1,0 +1,19 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+Staršev 18 trojic znotraj staršev 3090600 najmanjše vsote [314, 341, 98, 8]
+(100, 101, 61) B D mrež 3343552 maksimum -5041115683216
+(100, 100, 62) B D mrež 3496699 maksimum -1430104856556
+(100, 100, 62) B M mrež 4525453 maksimum -1459884227492
+(100, 100, 62) B B0 mrež 2849843 maksimum -2164059762408
+(100, 100, 62) M D mrež 3477348 maksimum -726549471363
+(100, 100, 62) M M mrež 4530065 maksimum -714437743357
+Mrež 22222960 maksimum -714437743357
+Ob FG262 pri vsakem F oba velika reza oddaljena, tudi ob prisotni E.
+Pri vsakem H odpade možnost B. Če E ni, pri vsakem H oba velika reza oddaljena.

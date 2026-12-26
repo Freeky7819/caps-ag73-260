@@ -1,0 +1,12 @@
+prvi_i 14 ujemanje 50.3
+smeri I 2 mreže 41990 največja cena -710624740192
+smeri I 3 mreže 84 največja cena -4423738504353582
+OK, prvi I je izključen ob vhodih iz PRVI_I.md
+prvi_i261 9 ujemanje 59.8
+DD0 3426503 -691715 izključena meja 21
+DDw 3426503 -4435637 izključena meja 18
+OK
+sredisce_i 3 ujemanje 19.6
+I (100, 99, 62) vse mreže 3453384 ND 2631631
+Z označenim središčem 4419293 največja cena -2032888
+Ob NN, DN, ND2 iz prvi_i261.py je pri vsakem I ob prvem I obvezen DD.

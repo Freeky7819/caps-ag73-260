@@ -1,0 +1,3 @@
+41 modelov pred in po preverjenih preslikavah 9033 278
+262 8619752 8610783 8610783 0 0
+PASS

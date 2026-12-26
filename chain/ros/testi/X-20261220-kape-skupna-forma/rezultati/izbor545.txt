@@ -1,0 +1,14 @@
+Smeri 98 največ -17010 rang 1 z enico 67 -309499
+Modelov 6326 različnih histogramov 4467
+Spodnja vsota na histogramih 101
+Spodnja vsota na histogramih 10
+(40, 40, 21) brez izbire 56537 z izbiro 630 največ -57092451
+P 227 šestork
+Spodnja vsota na histogramih 106
+Spodnja vsota na histogramih 101
+(40, 39, 22) brez izbire 57553 z izbiro 551 največ -79102571
+(40, 38, 23) brez izbire 54445 z izbiro 28 največ -99775050
+QR 318 šestork
+Zveza 545 skupin 103
+Najdražji skupini []
+OK

@@ -1,0 +1,12 @@
+Konstrukcija in C++ | 112 točk, enakost OK
+Tabela 13 | 101 točka, brez premic, podmnožica slike H
+Tabela 14 | 101 točka, brez premic, podmnožica slike H
+Tabela 21 | 101 točka, brez premic, podmnožica slike H
+Tabela 83 | 101 točka, brez premic, podmnožica slike H
+Pari 786432, različnih 786430, delež pregledov 0.013903 %
+primeri masa domene vozlišča listi razdalje izčrpne priče
+2157464 2895456 1331227 3480386 4560 4560 0 0
+CPU 8.345470 s | linearno 16.674 CPU h
+Pri efektivnem faktorju 64 | 15.63 min
+Pri efektivnem faktorju 32 | 31.26 min
+Pri efektivnem faktorju 16 | 62.53 min

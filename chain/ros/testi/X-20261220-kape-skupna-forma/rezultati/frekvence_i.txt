@@ -1,0 +1,4 @@
+I (100, 99, 62) vseh mrež 3453384
+T=0 DD 1164758 največja cena -324393 vsaj 23
+T ni nič DD 3426503 največja cena -725101 vsaj 33
+OK

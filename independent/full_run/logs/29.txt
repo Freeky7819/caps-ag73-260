@@ -1,0 +1,8 @@
+41 modelov pred in po preverjenih preslikavah 9033 278
+0 216
+50 216
+100 216
+150 216
+200 216
+PASS
+5 216 3492018856 6542049 6542049 0 0

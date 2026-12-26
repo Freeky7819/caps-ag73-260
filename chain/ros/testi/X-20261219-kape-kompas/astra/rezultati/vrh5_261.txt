@@ -1,0 +1,69 @@
+Kapa 9 pari po projekcijah [0, 1, 1, 1] skupaj 3
+Dve bijekciji, normirane permutacije s kapo 9216 najmanj parov 6
+Najmanjše število singularnih parov pri devetih točkah 3
+n L pri +36 L pri +54
+55 1552 1552
+56 1456 1456
+57 1494 1548
+58 1504 1504
+59 1540 1594
+60 1548 1548
+61 1582 1636
+62 1588 1588
+63 1512 1512
+64 1408 1408
+95 1468 1522
+96 1440 1440
+97 1438 1492
+98 1408 1408
+99 1512 1512
+100 1588 1588
+101 1582 1636
+102 1548 1548
+103 1540 1594
+104 1504 1504
+105 1494 1548
+106 1456 1456
+Profil (104, 98, 59) predhodnih 125
+  Forma (0, 0, 1) minimum 73
+  Forma (0, 1, 0) minimum 92
+  Forma (0, 1, 2) minimum 189
+  Forma (1, 0, 2) minimum 344
+(104, 98, 59) M D mreže 2060765 maksimum -225792484816
+Profil (104, 97, 60) predhodnih 126
+(104, 97, 60) M A mreže 2144070 maksimum -74848854778
+Profil (103, 99, 59) predhodnih 127
+(103, 99, 59) M D mreže 2353788 maksimum -1552076511144
+  Histogrami 103 18 minimum 323
+(103, 99, 59) B D mreže 2287235 maksimum -3756973142316
+Profil (103, 98, 60) predhodnih 128
+(103, 98, 60) M D mreže 2437461 maksimum -442544841919
+  Histogrami 103 18 minimum 314
+(103, 98, 60) B D mreže 2373679 maksimum -2914635565981
+Profil (102, 99, 60) predhodnih 129
+(102, 99, 60) M D mreže 2808950 maksimum -111334404485
+  Histogrami 102 816 minimum 3
+(102, 99, 60) B D mreže 2782855 maksimum -3561306340071
+Profil (102, 98, 61) predhodnih 130
+(102, 98, 61) M D mreže 2899051 maksimum -393373525283
+  Forma (0, 0, 1) minimum 152
+  Forma (0, 1, 0) minimum 410
+  Forma (0, 1, 1) minimum 218
+  Forma (0, 1, 2) minimum 221
+(102, 98, 61) M D mreže 2899051 maksimum -6550536525
+  Histogrami 102 816 minimum 335
+(102, 98, 61) B D mreže 2873809 maksimum -1172171878229
+Profil (101, 100, 60) predhodnih 131
+(101, 100, 60) M D mreže 3054176 maksimum -3083474497905
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+  Histogrami 101 36253 minimum 361
+(101, 100, 60) B D mreže 3155911 maksimum -262698183857
+Mrež s ponovitvami 34130801 maksimum -6550536525
+Splošnih prepovedi 132 od tega v C 128 preostane 8
+Preostali v C [(103, 97, 61), (102, 97, 62), (101, 99, 61), (101, 98, 62), (100, 100, 61), (100, 99, 62), (100, 98, 63), (99, 99, 63)]

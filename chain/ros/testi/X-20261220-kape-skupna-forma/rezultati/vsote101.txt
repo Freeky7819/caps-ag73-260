@@ -1,0 +1,22 @@
+Mreže nivojev [((22, 45, 45), 56), ((40, 36, 36), 308)]
+Polne množice vsot 1092 po 243
+Zunanji par 22 [(1, 12320), (11, 56)]
+Zunanji par 36 [(1, 20160), (2, 25200), (3, 40320), (4, 20160), (5, 16128), (6, 5040), (10, 504)]
+Zunanji par 40 [(1, 1120), (2, 5040), (3, 20160), (4, 20160), (5, 13104), (6, 2520), (10, 112), (20, 308)]
+Zunanji par 45 [(5, 22176)]
+Posebne incidence 56 11 20
+Trojice 99 703 520
+Trojice 100 666 456
+Trojice 101 630 396
+Trojice 102 595 340
+Trojice 103 561 288
+Trojice 104 528 240
+Trojice 105 496 196
+Trojice 106 465 156
+Trojice 107 435 120
+Trojice 108 406 88
+Trojice 109 378 60
+Trojice 110 351 36
+Trojice 111 325 18
+Trojice 112 300 6
+OK

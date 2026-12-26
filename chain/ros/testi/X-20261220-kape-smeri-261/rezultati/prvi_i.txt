@@ -1,0 +1,14 @@
+Rang 4, vozlišča pregleda devetih točk 36200
+Rang 4, 100 točk, spodnja meja 1588
+Rang 4, 62 točk, spodnja meja 1588
+forma [0, 0, 1] minimum -59087999405068
+forma [0, 1, 0] minimum -12219080610322
+forma [0, 1, 1] minimum -238330906664
+forma [1, 0, 0] minimum -20087040316772
+forma [1, 0, 2] minimum -77277156776
+Prepovedi zunaj C [(101, 97, 63), (105, 96, 60), (109, 95, 57), (110, 95, 56), (111, 95, 55), (112, 95, 54)]
+I (100, 99, 62) osnovne mreže 3453384 po prepovedih 3400018
+smeri I 1 mreže 3332614 največja cena -353173581990
+smeri I 2 mreže 41990 največja cena -710624740192
+smeri I 3 mreže 84 največja cena -4423738504353582
+OK, prvi I je izključen ob vhodih iz PRVI_I.md

@@ -1,0 +1,51 @@
+1fcfb3c56332ce46dc11c5551ff67f638ec1c802 preverjenih datotek 577
+5a04310bf8a88be7e90f310208afb6f7504d41bf preverjenih datotek 203
+[1/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 uvozi262.py
+A os43.models iz X-20261220-kape-zunaj in skupaj102.base iz astra
+S os43.models iz X-20261220-kape-zunaj in skupaj102.base iz astra
+Oba vrstna reda uvozov OK
+[2/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 -c 'from pathlib import Path
+from itertools import combinations
+r=Path('"'"'kapa236.txt'"'"').read_text('"'"'ascii'"'"').splitlines()
+assert all(len(u)==7 and set(u)<=set('"'"'012'"'"') for u in r)
+T={tuple(map(int,u)) for u in r}
+assert len(T)==len(r)==236
+for x,y in combinations(T,2):
+    assert tuple((-a-b)%3 for a,b in zip(x,y)) not in T
+print(len(T))'
+236
+[3/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 stik40_astra.py 2
+Število smeri P ali Q po osnovnih momentih vsaj 12 maksimum -889346000
+(40, 40, 22) all 39808 maksimumi {'wide': -756958000, 'hit': -941687000, 'contact': -627916000}
+{'P+Q': 28, 'stiki 16+ na smer': 29, 'šopi 16+ skozi vsako P': 9}
+(40, 39, 23) all 40526 maksimumi {'wide': -995201000, 'hit': -46829000, 'high': -103244000, 'contact': -580016000}
+{'P+Q': 68, 'stiki 16+ na smer': 1, 'šopi 16+': 318, 'šopi 17+': 106}
+(40, 40, 22) zero 12956 maksimumi {'wide': -627744000, 'hit': -605716000, 'contact': -413242000}
+{'P+Q': 29, 'stiki 16+ na smer': 33, 'šopi 16+ skozi vsako P': 12}
+(40, 40, 22) rank1 4526 maksimumi {'wide': -653956000, 'hit': -630706000, 'high': -297110000, 'contact': -467311000, 'izbor': -99957883}
+{'P+Q': 39, 'stiki 16+ na smer': 66, 'šopi 16+ skozi vsako P': 19, 'šopi 17+': 16, 'izbor': 33, 'izven izbora': 4389}
+Mrež 97816 P ali Q skupaj vsaj 28
+Nujen je stik dveh 40-kap v vsaj 16 točkah.
+[4/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 skupaj102.py manj102.json
+Število smeri P ali Q po osnovnih momentih vsaj 12 maksimum -889346000
+(40, 40, 22) mrež 39808 z izbranim stikom 198 maksimum ostalih -9843589
+(40, 39, 23) mrež 40526 z izbranim stikom 13 maksimum ostalih -9461436
+Mrež 80334 zunaj izbora 80123 največja cena -9461436
+PP {16: 3, 17: 14, 18: 16, 19: 5}
+PQ {17: 6, 18: 10, 19: 5}
+QQ {17: 1, 18: 2, 19: 2}
+Pod pogoji v SKUPAJ102.md je nujna ena od 64 navedenih mrež.
+[5/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 most64.py
+PP 16 {'blokov': 2244, 'parov': 273743115, 'po_filtru': 117777659, 'vozlišč': 1975002132, 'prič': 15643635, 'mrež': 3}
+PP 17 {'blokov': 2002, 'parov': 1836132655, 'po_filtru': 453841478, 'vozlišč': 5069221488, 'prič': 3060, 'mrež': 14}
+PP 18 {'blokov': 320, 'parov': 490521351, 'po_filtru': 22424808, 'vozlišč': 275908726, 'prič': 0, 'mrež': 16}
+PP 19 {'blokov': 5, 'parov': 31050576, 'po_filtru': 143767, 'vozlišč': 1828461, 'prič': 0, 'mrež': 5}
+PQ 17 {'blokov': 858, 'parov': 119190143, 'po_filtru': 920337, 'vozlišč': 13987419, 'prič': 0, 'mrež': 6}
+PQ 18 {'blokov': 200, 'parov': 259947037, 'po_filtru': 382685, 'vozlišč': 2735777, 'prič': 0, 'mrež': 10}
+PQ 19 {'blokov': 5, 'parov': 9912214, 'po_filtru': 63820, 'vozlišč': 146152, 'prič': 0, 'mrež': 5}
+QQ 17 {'blokov': 143, 'parov': 19435368, 'po_filtru': 5, 'vozlišč': 5, 'prič': 0, 'mrež': 1}
+QQ 18 {'blokov': 40, 'parov': 90748392, 'po_filtru': 3378, 'vozlišč': 159692, 'prič': 0, 'mrež': 2}
+QQ 19 {'blokov': 2, 'parov': 4128600, 'po_filtru': 31994, 'vozlišč': 160302, 'prič': 0, 'mrež': 2}
+Skupaj {'blokov': 5819, 'parov': 3134809451, 'po_filtru': 595589931, 'vozlišč': 7339150154, 'prič': 15646695, 'mrež': 64}
+Arhivi pokrivajo vseh 64 zahtevanih mrež. Nujnost seznama in ponovitev geometrije sta ločena koraka.
+Uspešen obseg osnove

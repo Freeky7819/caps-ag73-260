@@ -1,0 +1,11 @@
+(103, 100, 58) M D mreže 2247611 maksimum -602326730268
+  Histogrami 103 18 minimum 310
+(103, 100, 58) B D mreže 2178185 maksimum -1548528767915
+  Histogrami 102 816 minimum 313
+(102, 100, 59) B D mreže 2680705 maksimum -962110925087
+(102, 100, 59) M D mreže 2689422 maksimum -934087715604
+(105, 97, 59) M A mreže 1720630 maksimum -389611704984
+(104, 99, 58) M D mreže 1978369 maksimum -835779551348
+Mrež 13494922 maksimum -389611704984
+Splošnih prepovedi 125 od tega v C 121 preostane 15
+Največji preostali v C (104, 98, 59)

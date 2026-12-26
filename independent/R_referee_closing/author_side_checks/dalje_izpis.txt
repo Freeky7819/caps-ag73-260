@@ -1,0 +1,18 @@
+Preseki treh premikov [(0, 85372), (1, 18480), (4, 138600), (5, 22176)]
+blokov 1319 ze koncanih 0
+Preseki treh premikov [(0, 85372), (1, 18480), (4, 138600), (5, 22176)]
+blokov 1319 ze koncanih 760
+Vseh parov 27314496 Counter({'pari': 18639764, 'malo': 6500478, 'robovi': 2174155, 'posebni': 98, 'enaki': 1})
+Odprte veje 0 []
+Izbrisi 11 najvec 15
+Izbrisi 12 najvec 20
+Izbrisi 13 najvec 21
+Izbrisi 14 najvec 24
+Izbrisi 15 najvec 26
+Izbrisi 16 najvec 27
+Izbrisi 17 najvec 40
+Izbrisi 18 najvec 45
+Izbrisi 19 najvec 50
+Izbrisi 20 najvec 56
+Izbrisi 21 najvec 62
+KONCANO

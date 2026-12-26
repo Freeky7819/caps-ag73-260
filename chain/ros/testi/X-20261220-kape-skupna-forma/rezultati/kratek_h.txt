@@ -1,0 +1,6 @@
+Pred dodatnimi izločitvami 3065457
+Pogledov H 1 mrež 2853321 maksimum -4290190
+Pogledov H 2 mrež 18719 maksimum -4854476
+Pogledov H 3 mrež 57 maksimum -220540053810
+Skupaj 2872097 maksimum -4290190
+OK

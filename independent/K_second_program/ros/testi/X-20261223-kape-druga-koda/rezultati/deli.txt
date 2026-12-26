@@ -1,0 +1,21 @@
+Del 0/2 | že zapisano 0 | v tem zagonu 1
+niti=2 razvoj_s=0.309673 iskanje_s=0.001725 cpu_s=0.000856
+Proces 1.709 s | največji RSS otroka 103980 KiB
+Deli 0/2 | bloki 1/108905 | vsi natanko enkrat NE | odprti primeri 15375179243 | masa 4500/20826574395 | priče 0
+NEODLOČENO
+Del 0/2 | že zapisano 1 | v tem zagonu 2
+niti=2 razvoj_s=0.304596 iskanje_s=0.001790 cpu_s=0.001380
+Proces 1.703 s | največji RSS otroka 103980 KiB
+Deli 0/2 | bloki 3/108905 | vsi natanko enkrat NE | odprti primeri 15375174504 | masa 12474/20826574395 | priče 0
+NEODLOČENO
+Del 1/2 | že zapisano 0 | v tem zagonu 3
+niti=2 razvoj_s=0.306937 iskanje_s=0.058520 cpu_s=0.062897
+Proces 1.736 s | največji RSS otroka 103980 KiB
+Deli 0/2 | bloki 6/108905 | vsi natanko enkrat NE | odprti primeri 15375153292 | masa 41994/20826574395 | priče 0
+NEODLOČENO
+Del 0/2 | že zapisano 3 | v tem zagonu 0
+Deli 0/2 | bloki 6/108905 | vsi natanko enkrat NE | odprti primeri 15375153292 | masa 41994/20826574395 | priče 0
+NEODLOČENO
+LOČENA VAJA | samo prvih šest skupin | Deli 2/2 | bloki 6/6 | vsi natanko enkrat DA | odprti primeri 0 | masa 41994/41994 | priče 0
+Vaja s spremenjeno maso in obnovljenim podpisom | Neujemanje dvojnega štetja pri skupini 0
+K ostaja NEODLOČENO. Vaja se ne všteva v strežniške rezultate.

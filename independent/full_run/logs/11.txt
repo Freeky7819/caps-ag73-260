@@ -1,0 +1,28 @@
+Prvotnih kritičnih profilov 18
+(16, 16, 8) mrež 4826 največja cena -416509616
+(20, 15, 5) mrež 2461 največja cena -10744708830
+V vsaki 40-kapi je vsaj eden od 16 profilov [(20, 20, 0), (20, 19, 1), (20, 18, 2), (20, 17, 3), (20, 16, 4), (19, 19, 2), (19, 18, 3), (19, 17, 4), (19, 16, 5), (19, 15, 6), (18, 18, 4), (18, 17, 5), (18, 16, 6), (18, 15, 7), (17, 17, 6), (17, 16, 7)]
+Prvi nivo vsaj 17 drugi vsaj 15 tretji največ 7
+Razredi 6326 histogrami 4467 pari (največja razširitev, histogram) 4470
+Največja razširitev 40..45 4146 389 16 0 0 1775
+Porazdelitev števila razredov na histogram [(1, 3943), (2, 320), (3, 49), (4, 31), (5, 17), (6, 15), (7, 12), (8, 15), (9, 5), (10, 9), (11, 4), (12, 9), (13, 1), (14, 3), (15, 5), (16, 5), (17, 2), (18, 3), (19, 4), (20, 1), (21, 2), (22, 2), (24, 2), (26, 3), (27, 1), (28, 1), (32, 1), (45, 1), (68, 1)]
+Največ razredov v enem histogramu 68
+Razvrstitev 17 19532 143
+Bloki pri c≥2 374 surove kape 398083
+(17, 17, 6) 11833
+(17, 16, 7) 31110
+(18, 18, 4) 298682
+(18, 17, 5) 3303
+(18, 16, 6) 10776
+(18, 15, 7) 30346
+(19, 19, 2) 38
+(19, 18, 3) 474
+(19, 17, 4) 102
+(19, 16, 5) 150
+(19, 15, 6) 289
+(20, 18, 2) 10159
+(20, 17, 3) 579
+(20, 16, 4) 242
+Preverjene slike pri c=0,1 16004
+Skupaj preverjene afine slike 414087
+Vsi bloki in pokritje OK

@@ -1,0 +1,13 @@
+Predloge brez poravnave [(322, '00010304090a0c0e1b1c1e24292a2c35'), (417, '00010304090a0c0e1b1c1e26282f333a'), (659, '00010304090a0e11171b1c1e20242728'), (720, '00010304090a0e111b1c1e24262a3145')]
+Modeli 40 6326 predloge 913 poravnave 517127
+a  predloge  pojavitve  različni_zapisi_sosednjih_nivojev
+16 748 295770 381980
+17 143 117822 110376
+18 20 100048 97011
+19 1 2781 2743
+20 1 706 792
+Predloga 132 osi 8 9 parov 72 s pričami 3 četveric s parom 3 več četveric 0 dopolnitev 48 najmanjši presek 100
+Predloga 133 osi 9 8 parov 230 s pričami 3 četveric s parom 3 več četveric 0 dopolnitev 48 najmanjši presek 100
+Predloga 348 osi 9 9 parov 16 s pričami 2 četveric s parom 6 več četveric 2 dopolnitev 122 najmanjši presek 100
+Predloga 632 osi 8 8 parov 360 s pričami 9 četveric s parom 9 več četveric 0 dopolnitev 144 najmanjši presek 100
+OK

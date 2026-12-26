@@ -1,0 +1,80 @@
+1fcfb3c56332ce46dc11c5551ff67f638ec1c802 preverjenih datotek 577
+5a04310bf8a88be7e90f310208afb6f7504d41bf preverjenih datotek 203
+[1/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 uvozi262.py
+[2/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 -c 'from pathlib import Path
+from itertools import combinations
+r=Path('"'"'kapa236.txt'"'"').read_text('"'"'ascii'"'"').splitlines()
+assert all(len(u)==7 and set(u)<=set('"'"'012'"'"') for u in r)
+T={tuple(map(int,u)) for u in r}
+assert len(T)==len(r)==236
+for x,y in combinations(T,2):
+    assert tuple((-a-b)%3 for a,b in zip(x,y)) not in T
+print(len(T))'
+[3/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 stik40_astra.py 2
+[4/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 skupaj102.py manj102.json
+[5/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 most64.py
+[6/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 preveri.py 3 --razsiritev --odboji
+[7/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 par102.py 3
+[8/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 par100.py 3
+[9/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 delta102.py
+[10/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 par99.py 2
+[11/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 nujni102.py 3
+[12/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 legasest.py
+[13/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 odboj.py
+[14/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 tipi41.py
+[15/64] ros/testi/X-20261219-kape-pogledi  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 -c 'import os,sys
+sys.path.insert(0,os.getcwd())
+import inputs
+h=inputs.generate()
+assert h==inputs.read()
+print({k:len(v) for k,v in h.items()})'
+[16/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 modeli.py
+[17/64] ros/testi/X-20261220-kape-zunaj  cl.exe /O2 /EHsc /utf-8 /std:c++17 /arch:AVX2 presek.cpp
+[18/64] ros/testi/X-20261220-kape-zunaj  cl.exe /O2 /EHsc /utf-8 /std:c++17 /arch:AVX2 izbrisa.cpp
+[19/64] ros/testi/X-20261220-kape-zunaj  cl.exe /O2 /EHsc /utf-8 /std:c++17 /arch:AVX2 izjemna.cpp
+[20/64] ros/testi/X-20261220-kape-zunaj  cl.exe /O2 /EHsc /utf-8 /std:c++17 /arch:AVX2 lega41.cpp
+[21/64] ros/testi/X-20261220-kape-zunaj  cl.exe /O2 /EHsc /utf-8 /std:c++17 /arch:AVX2 os43.cpp
+[22/64] ros/testi/X-20261220-kape-zunaj  cl.exe /O2 /EHsc /utf-8 /std:c++17 /arch:AVX2 rez17_101.cpp
+[23/64] ros/testi/X-20261220-kape-zunaj  cl.exe /O2 /EHsc /utf-8 /std:c++17 /arch:AVX2 stik40.cpp
+[24/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 stik101.py presek.exe 3
+[25/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 cena101.py
+[26/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 ena101.py presek.exe 2
+[27/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 mesani.py presek.exe 2
+[28/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 ostali.py presek.exe 2
+[29/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 ozki101.py presek.exe 16 3
+[30/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 ozki101.py presek.exe 15 3
+[31/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 ozki101.py presek.exe 10 3
+[32/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 ozki101.py presek.exe 5 2
+[33/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 ozki101.py presek.exe r 2
+[34/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 cena102.py
+[35/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 tocke41.py
+[36/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 os43.py os43.exe 4
+[37/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 cista43.py
+[38/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 izbrisa.py izbrisa.exe 98
+[39/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 izjemna.py lega41.exe izjemna.exe 98
+[40/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 kratek103.py
+[41/64] ros/testi/X-20261219-kape-sence/znotraj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 tezisce.py
+[42/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 pregled101.py rez17_101.exe 3
+[43/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 smeri98.py presek.exe 3
+[44/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 primer16.py
+[45/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 prelet.py
+[46/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 masa64.py
+[47/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 stik40.py stik40.exe 17 3
+[48/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 dodatne40.py stik40.exe 17 3
+[49/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 qq40.py stik40.exe 17 3
+[50/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 vec40.py PQ stik40.exe 17 3
+[51/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 stik40.py stik40.exe 18 3
+[52/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 dodatne40.py stik40.exe 18 3
+[53/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 qq40.py stik40.exe 18 3
+[54/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 vec40.py PQ stik40.exe 18 3
+[55/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 stik40.py stik40.exe 19 3
+[56/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 dodatne40.py stik40.exe 19 3
+[57/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 qq40.py stik40.exe 19 3
+[58/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 vec40.py PQ stik40.exe 19 3
+[59/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 vec40.py PP stik40.exe 18 3
+[60/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 vec40.py PP stik40.exe 17 2 --rob
+[61/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 vec40.py PP stik40.exe 17 3
+[62/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 stik16.py stik40.exe 16 6
+[63/64] ros/testi/X-20261220-kape-zunaj  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 most64.py
+[64/64] ros/testi/X-20261219-kape-kompas/astra  'C:\Program Files\Python312\python.exe' -I -S -B -X utf8 veriga262.py ../../X-20261220-kape-isti-dvig 1
+Uspešen obseg seznam

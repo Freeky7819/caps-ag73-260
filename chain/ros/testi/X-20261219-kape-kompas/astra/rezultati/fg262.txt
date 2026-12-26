@@ -1,0 +1,23 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+(100, 101, 61) M D mrež 3336018 dvigov 3336018 maksimum -245132086614
+(100, 101, 61) B D mrež 3332075 dvigov 9094188 maksimum -77394599329
+(99, 101, 62) M D mrež 3754709 dvigov 3754709 maksimum -1375160965248
+(99, 101, 62) B D mrež 3755430 dvigov 10358366 maksimum -671082418537
+Mrež 14178232 dvigov 26543281 maksimum -77394599329
+Ob POGOJ100 in PRVI101 pri F in G manjši od obeh velikih rezov ni vsebovan v 112-kapi.
+Ob odsotnosti E sta pri vseh F in G oba velika reza oddaljena.

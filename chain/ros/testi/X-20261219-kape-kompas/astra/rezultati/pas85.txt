@@ -1,0 +1,55 @@
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(112, 91, 59) M A None mrež 102950 maksimum -593632978215
+(112, 90, 60) M A None mrež 106747 maksimum -263212709481
+(112, 89, 61) M A None mrež 108763 maksimum -465365288898
+(112, 88, 62) M A None mrež 111378 maksimum -356017998756
+(112, 87, 63) M A None mrež 114552 maksimum -273527463099
+(112, 86, 64) M A None mrež 115999 maksimum -39059087914
+(112, 85, 65) M A None mrež 117977 maksimum -34028061578
+(111, 91, 60) M A None mrež 203143 maksimum -476319182706
+(111, 90, 61) M A None mrež 210171 maksimum -320290252580
+(111, 89, 62) M A None mrež 213775 maksimum -286521914886
+(111, 88, 63) M A None mrež 218537 maksimum -272381221284
+(111, 87, 64) M A None mrež 224386 maksimum -161397687074
+(111, 86, 65) M A None mrež 226910 maksimum -51244916879
+(111, 85, 66) M A None mrež 230509 maksimum -27054719855
+(111, 84, 67) M A None mrež 235085 maksimum -53518561928
+(111, 83, 68) M A None mrež 236576 maksimum -13041903721
+(110, 91, 61) M A None mrež 394729 maksimum -460771202265
+(110, 90, 62) M A None mrež 407637 maksimum -84199483158
+(110, 89, 63) M A None mrež 413843 maksimum -290663293214
+(110, 88, 64) M A None mrež 422303 maksimum -256982077319
+(110, 87, 65) M A None mrež 432903 maksimum -101765404676
+(110, 86, 66) M A None mrež 437075 maksimum -27302319187
+(110, 85, 67) M A None mrež 443340 maksimum -47214561440
+(110, 84, 68) M A None mrež 451537 maksimum -21283217655
+(110, 83, 69) M A None mrež 453756 maksimum -33432977000
+(109, 91, 62) M A None mrež 575412 maksimum -230675596196
+(109, 90, 63) M A None mrež 593033 maksimum -143937619917
+(109, 89, 64) M A None mrež 600912 maksimum -135021220113
+(109, 88, 65) M A None mrež 612096 maksimum -96295784287
+(109, 87, 66) M A None mrež 626370 maksimum -6001174844
+(109, 86, 67) M A None mrež 631420 maksimum -27372421401
+(109, 85, 68) M A None mrež 639544 maksimum -27142565273
+(108, 91, 63) M A None mrež 858202 maksimum -15760311404
+(108, 90, 64) M A None mrež 882851 maksimum -18209848507
+(108, 89, 65) M A None mrež 892516 maksimum -32207642458
+(108, 88, 66) M A None mrež 907383 maksimum -84444458599
+(108, 87, 67) M A None mrež 926970 maksimum -5878600494
+(108, 86, 68) M A None mrež 932534 maksimum -63981689990
+(107, 92, 63) M A None mrež 1092313 maksimum -6650543078
+(105, 94, 63) M A None mrež 1716265 maksimum -6911796025
+Dodatnih izločitev 40 mrež 19122402 maksimum -5878600494
+Prepovedi za vsak pojav 196
+Pri a = 102 je v poljubni smeri b največ 97
+Pri a = 103 je v poljubni smeri b največ 96
+Pri a = 104 je v poljubni smeri b največ 94
+Pri a = 105 je v poljubni smeri b največ 93
+Pri a = 106 je v poljubni smeri b največ 93
+Pri a = 107 je v poljubni smeri b največ 91
+Pri a = 108 je v poljubni smeri b največ 85
+Pri a = 109 je v poljubni smeri b največ 84
+Pri a = 110 je v poljubni smeri b največ 82
+Pri a = 111 je v poljubni smeri b največ 82
+Pri a = 112 je v poljubni smeri b največ 84

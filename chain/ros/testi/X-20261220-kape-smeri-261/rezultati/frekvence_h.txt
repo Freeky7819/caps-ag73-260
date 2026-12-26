@@ -1,0 +1,25 @@
+Rang 4, vozlišča pregleda devetih točk 36200
+Rang 4, 100 točk, spodnja meja 1588
+Rang 4, 62 točk, spodnja meja 1588
+LO [0, 0, 1] minimum -827023150892
+LO [0, 1, 0] minimum -689992595180
+LO [1, 0, 0] minimum -2251375481754
+LO [1, 0, 2] minimum 139731490910
+LO [1, 1, 1] minimum -335803920546
+LO [1, 1, 2] minimum -155919959022
+HI [0, 1, 0] minimum -286865416626
+HI [1, 0, 0] minimum -1211884249462
+HI [1, 1, 0] minimum -42390485877
+HI [1, 1, 2] minimum -14320031032
+H (100, 100, 61) prepovedi zunaj C [(105, 96, 60), (109, 95, 57), (110, 95, 56), (111, 95, 55), (112, 95, 54)]
+osnovne mreže 3380992 po prepovedih 3357887
+HI smeri H 1 mreže 1081306 največ -145509098294
+HI smeri H 2 mreže 19091 največ -286561581516
+HI smeri H 3 mreže 62 največ -431980067834
+LO smeri H 1 mreže 1081306 največ -198817055804
+LO smeri H 2 mreže 19091 največ -398297356736
+LO smeri H 3 mreže 62 največ -1672209481511396
+NZ smeri H 1 mreže 3303663 največ -1857931944
+NZ smeri H 2 mreže 19091 največ -3715418352
+NZ smeri H 3 mreže 62 največ -5575076748
+OK, prvi H zahteva h <= 80 za S != 0 ter 55 <= h <= 139 za S = 0

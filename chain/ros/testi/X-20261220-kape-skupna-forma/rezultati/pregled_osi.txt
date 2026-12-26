@@ -1,0 +1,12 @@
+Preverjeni vnosi need 1407672
+Predloge brez poravnave [(322, '00010304090a0c0e1b1c1e24292a2c35'), (417, '00010304090a0c0e1b1c1e26282f333a'), (659, '00010304090a0e11171b1c1e20242728'), (720, '00010304090a0e111b1c1e24262a3145')]
+Modeli 40 6326 predloge 913 poravnave 517127
+a  predloge  pojavitve  različni_zapisi_sosednjih_nivojev
+16 748 295770 381980
+17 143 117822 110376
+18 20 100048 97011
+19 1 2781 2743
+20 1 706 792
+Preverjene osi in produkti [('L', 536299), ('R', 5519647), ('brez obrata', 12861), ('obrat', 2805), ('pari', 4032884699)]
+Vsi bloki 15666
+OK

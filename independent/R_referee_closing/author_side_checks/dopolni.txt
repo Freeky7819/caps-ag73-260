@@ -1,0 +1,4 @@
+(a) Aut(M) je tranzitivna na 112 tockah: za vsako tocko najdena linearna slika baze
+(c) orbite zunanjih tock: [1, 112, 504]
+(a) katalog 6: moj 10968 paket 10968 enaka mnozica True
+(b) slojev s 36: 616 ; po izbrisu 2 tock najvec prostih zunanjih tock 10 -> kapa z >=34 skupnimi ima najvec 44 <45

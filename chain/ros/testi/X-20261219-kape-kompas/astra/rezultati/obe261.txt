@@ -1,0 +1,72 @@
+(104, 99, 58) M M po razmiku 56
+(103, 100, 58) M M po razmiku 56
+Prečnih prepovedi 117
+(103, 100, 58) M B* mreže 2819774 maksimum -14101118662728
+Prečnih prepovedi 0
+  Histogrami 103 18 minimum 349
+(103, 100, 58) B M mreže 2766921 maksimum -11313765540263
+Prečnih prepovedi 0
+  Histogrami 103 18 minimum 344
+(103, 100, 58) B B* mreže 2770876 maksimum -1627665828275
+Prečnih prepovedi 0
+(102, 100, 59) M M mreže 3394034 maksimum -3097531097603
+Prečnih prepovedi 117
+(102, 100, 59) M B* mreže 3382681 maksimum -6930590491818
+Prečnih prepovedi 0
+  Histogrami 102 816 minimum 277
+(102, 100, 59) B M mreže 3367860 maksimum -7725127674852
+Prečnih prepovedi 117
+  Histogrami 102 816 minimum 328
+(102, 100, 59) B B* mreže 3353421 maksimum -11442274641013
+Prečnih prepovedi 0
+(101, 100, 60) M M mreže 3947423 maksimum -7069129824999
+Prečnih prepovedi 117
+(101, 100, 60) M B* mreže 3924639 maksimum -1339323846951
+Prečnih prepovedi 0
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+  Histogrami 101 36253 minimum 142
+(101, 100, 60) B M mreže 3940012 maksimum -12030913609326
+Prečnih prepovedi 117
+  Histogrami 101 36253 minimum 75
+(101, 100, 60) B B* mreže 3914940 maksimum -4275380927115
+Prečnih prepovedi 117
+(104, 99, 58) M B* mreže 2699774 maksimum -14406363442989
+Prečnih prepovedi 0
+(103, 99, 59) M M mreže 3246130 maksimum -9545206087458
+Prečnih prepovedi 117
+(103, 99, 59) M B* mreže 3234587 maksimum -7597730350591
+Prečnih prepovedi 0
+  Histogrami 103 18 minimum 1
+(103, 99, 59) B M mreže 3182992 maksimum -20667947719243
+Prečnih prepovedi 0
+  Histogrami 103 18 minimum 331
+(103, 99, 59) B B* mreže 3187333 maksimum -103894557684
+Prečnih prepovedi 0
+(102, 99, 60) M M mreže 3898955 maksimum -4768264301171
+Prečnih prepovedi 117
+(102, 99, 60) M B* mreže 3875773 maksimum -1619658078724
+Prečnih prepovedi 0
+  Histogrami 102 816 minimum 222
+(102, 99, 60) B M mreže 3870061 maksimum -10519296879585
+Prečnih prepovedi 117
+  Histogrami 102 816 minimum 12
+(102, 99, 60) B B* mreže 3843131 maksimum -4870364847645
+Prečnih prepovedi 0
+(101, 99, 61) M M mreže 4531297 maksimum -4111969170752
+Prečnih prepovedi 134
+(101, 99, 61) M B* mreže 4375822 maksimum -3849505999636
+Prečnih prepovedi 0
+  Histogrami 101 36253 minimum 270
+(101, 99, 61) B M mreže 4523453 maksimum -6641492491395
+Prečnih prepovedi 117
+  Histogrami 101 36253 minimum 337
+(101, 99, 61) B B* mreže 4479986 maksimum -3776754508141
+Mrež 86531875 maksimum -103894557684
+Oddaljenost v vseh smereh [(104, 99, 58), (103, 100, 58), (103, 99, 59), (102, 100, 59), (102, 99, 60), (101, 100, 60)]
+Oddaljenost pri prvem (101, 99, 61)

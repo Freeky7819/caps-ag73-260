@@ -1,0 +1,30 @@
+20. december 2026, ob zamrznitvi programa. A je glava ob tem preverjanju.
+S je commit združitve obeh vhodnih map. Vrh veje S vsebuje še zapis na tabli.
+S = 5a04310bf8a88be7e90f310208afb6f7504d41bf
+
+Astra #268
+$ git push origin HEAD:refs/heads/run/X-20261219-kape-kompas-astra
+To https://github.com/Freeky7819/vmes-lab
+   9040610c..1fcfb3c5  HEAD -> run/X-20261219-kape-kompas-astra
+$ git status
+On branch run/X-20261219-kape-kompas-astra
+Your branch is up to date with 'origin/run/X-20261219-kape-kompas-astra'.
+
+nothing to commit, working tree clean
+$ git rev-parse HEAD "@{upstream}"
+1fcfb3c56332ce46dc11c5551ff67f638ec1c802
+1fcfb3c56332ce46dc11c5551ff67f638ec1c802
+
+Sence #280
+$ git push origin 69527b09eba45dfc3b1526c797455bada483a11f:refs/heads/agent/codex/X-20261220-kape-isti-rez
+Everything up-to-date
+$ git status
+On branch agent/codex/X-20261220-kape-isti-rez
+Your branch is up to date with 'origin/agent/codex/X-20261220-kape-isti-rez'.
+
+nothing to commit, working tree clean
+$ git rev-parse HEAD "@{upstream}"
+69527b09eba45dfc3b1526c797455bada483a11f
+69527b09eba45dfc3b1526c797455bada483a11f
+
+V obeh primerih sta pod statusom izpisana lokalni HEAD in vrh sledene veje, po vrsti.

@@ -1,0 +1,14 @@
+Profilov 507 prej 139 ostane 136 ob S=0 50
+Iz izbire izpustimo [(99, 98, 64), (101, 97, 63), (105, 96, 60)]
+Skupna cena 7653042 minimumi [0, 16578, 19710, 6048] tretji in četrti red 54432 121014
+dim 6 q običajna spodnja vsota 8328096 presežek 675054 štetja [8, 8, 4, 2]
+dim 6 q=0 C spodnja vsota 8817984 presežek 1164942 štetja [13, 13, 6, 3]
+dim 6 q=0 F spodnja vsota 9249552 presežek 1596510 štetja [8, 8, 8, 5]
+dim 6 q razcepljena ranga 2 C spodnja vsota 8817984 presežek 1164942 štetja [13, 13, 6, 3]
+dim 6 q razcepljena ranga 2 F spodnja vsota 8921502 presežek 1268460 štetja [6, 6, 6, 4]
+dim 6 najmanj smeri v C pri zgornjih pragovih [(99, 99, 63), (100, 98, 63), (100, 99, 62), (100, 100, 61)] [6, 6, 4, 2]
+dim 7 q običajna spodnja vsota 8817984 presežek 1164942 štetja [13, 13, 13, 3]
+dim 7 q=0 C spodnja vsota 13226976 presežek 5573934 štetja [60, 60, 60, 15]
+dim 7 q=0 F spodnja vsota 14642694 presežek 6989652 štetja [33, 33, 33, 18]
+dim 7 najmanj smeri v C pri zgornjih pragovih [(99, 99, 63), (100, 98, 63), (100, 99, 62), (100, 100, 61)] [13, 13, 13, 3]
+Nujen profil s seznama 136 ob a(6) <= 112.

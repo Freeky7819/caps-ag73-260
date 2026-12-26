@@ -1,0 +1,20 @@
+Izbor Senc je isti, P 185 in QR 176.
+Šestork 361 skupin 76 predlog s pari 902
+Samo izbrani bloki [(474, 8, 10), (474, 9, 10), (577, 9, 10), (580, 8, 10), (743, 9, 10), (748, 5, 8), (795, 7, 7), (898, 6, 7), (903, 5, 6), (911, 3, 7), (912, 6, 6)]
+a bloki pari po_situ mreze vozlisca price112 odprto
+16 5 306010 57589 510204 3480606 1793 0
+17 2 28171 9171 13849 145455 0 0
+18 2 177231 3542 8452 109194 0 0
+19 1 1533480 40119 80218 1770001 0 0
+20 1 2283840 4888 4888 28513 0 0
+Skupaj 11 4328732 115309 617611 5533769 1793 0
+Predloge brez poravnave [(322, '00010304090a0c0e1b1c1e24292a2c35'), (417, '00010304090a0c0e1b1c1e26282f333a'), (659, '00010304090a0e11171b1c1e20242728'), (720, '00010304090a0e111b1c1e24262a3145')]
+Modeli 40 6326 predloge 913 poravnave 517127
+a  predloge  pojavitve  različni_zapisi_sosednjih_nivojev
+16 748 295770 381980
+17 143 117822 110376
+18 20 100048 97011
+19 1 2781 2743
+20 1 706 792
+Preverjene tabele osi 10
+Ponovljena geometrija Python bloki 11

@@ -1,0 +1,4 @@
+Smeri P,Q,R skupaj vsaj 15/2 torej 8
+Ob težišču v kapi vsaj 14
+Mrež 54473 izbranih 15 ostalih 54458 največja cena -36966431303
+Ob odsotnosti P,Q eden od stikov R,R [(17, 17, 16, 10), (17, 17, 16, 11), (18, 16, 16, 11), (18, 17, 15, 11), (19, 18, 13, 13)]

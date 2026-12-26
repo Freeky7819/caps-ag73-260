@@ -1,0 +1,23 @@
+  Forma (0, 0, 1) minimum 152
+  Forma (0, 1, 0) minimum 1080033280
+  Forma (0, 1, 2) minimum 152
+  Forma (1, 0, 0) minimum 240
+  Forma (1, 0, 2) minimum 33030144
+  Forma (0, 0, 1) minimum 276824064
+  Forma (0, 1, 0) minimum 1098907648
+  Forma (0, 1, 2) minimum 16
+  Forma (1, 0, 0) minimum 1635778560
+  Forma (1, 0, 2) minimum 14680064
+  Forma (1, 2, 0) minimum 168
+  Forma (0, 0, 1) minimum 244
+  Forma (0, 1, 0) minimum 609746944
+  Forma (0, 1, 1) minimum 228
+  Forma (0, 1, 2) minimum 88
+  Forma (1, 0, 0) minimum 312
+  Forma (1, 0, 1) minimum 100
+  Forma (1, 0, 2) minimum 199229440
+  Forma (1, 1, 1) minimum 36
+S≠0 h 3 3 mrež 2979130 maksimum -8671374084916631953920
+S≠0 h 4 5 mrež 2979130 maksimum -1340713605574478905870
+S≠0 h 6 14 mrež 2979130 maksimum -4941238877603578001784
+Pri neničelni vsoti odpadejo tudi vsi h med 3 in 14.

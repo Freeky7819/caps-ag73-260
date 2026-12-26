@@ -1,0 +1,31 @@
+(103, 96, 62) M A mreže 2583985 maksimum -1155655180681
+(103, 95, 63) M A mreže 2657638 maksimum -721031901603
+(103, 94, 64) M A mreže 2752414 maksimum -292859458184
+(103, 93, 65) M A mreže 2866193 maksimum -397293856319
+  Histogrami 103 18 minimum 360
+(103, 96, 62) B A mreže 2527931 maksimum -1865212437286
+  Histogrami 103 18 minimum 333
+(103, 95, 63) B A mreže 2603935 maksimum -3425231399275
+  Histogrami 103 18 minimum 363
+(103, 94, 64) B A mreže 2700011 maksimum -2723561058698
+  Histogrami 103 18 minimum 1
+(103, 93, 65) B A mreže 2814243 maksimum -1972196705208
+  Histogrami 102 816 minimum 3
+(102, 96, 63) B A mreže 3054650 maksimum -814541019028
+  Histogrami 102 816 minimum 353
+(102, 95, 64) B A mreže 3139361 maksimum -2746468127719
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+  Histogrami 101 36253 minimum 6
+(101, 96, 64) B A mreže 3542270 maksimum -1519666765405
+  Histogrami 101 36253 minimum 133
+(101, 95, 65) B A mreže 3634205 maksimum -539670796976
+Mrež 34876836 maksimum -292859458184
+V celoti izločeni [(103, 96, 62), (103, 95, 63), (103, 94, 64), (103, 93, 65)]
+Prvi nivo vsebovan v 112-kapi [(102, 96, 63), (102, 95, 64), (101, 96, 64), (101, 95, 65)]
+Z OBROBJE261 splošnih prepovedi 205 zunaj C 73

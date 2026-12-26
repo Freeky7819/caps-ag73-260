@@ -1,0 +1,6 @@
+Qz minimum po 13 oblikah 20
+Qy minimum po 13 oblikah 176
+Qx−Qz minimum po 13 oblikah 218
+(106, 96, 59) M A mreže 1454972 maksimum -128206854842
+Splošnih prepovedi 121 od tega v C 117 preostane 19
+Največji preostali v C (105, 97, 59)

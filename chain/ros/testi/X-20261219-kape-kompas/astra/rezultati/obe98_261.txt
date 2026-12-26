@@ -1,0 +1,19 @@
+(104, 98, 59) M M mreže 3075783 maksimum -6126384353853
+(103, 98, 60) M M mreže 3689216 maksimum -9422706361864
+  Histogrami 103 18 minimum 304
+(103, 98, 60) B M mreže 3619639 maksimum -17644813127321
+(102, 98, 61) M M mreže 4428084 maksimum -7743830020412
+  Histogrami 102 816 minimum 343
+(102, 98, 61) B M mreže 4396225 maksimum -4949979181095
+(101, 98, 62) M M mreže 5141879 maksimum -5562171112911
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+  Histogrami 101 36253 minimum 346
+(101, 98, 62) B M mreže 5133518 maksimum -7089144717561
+Mrež 29484344 maksimum -4949979181095
+Nevsebovanost 98 pri velikostih X [101, 102, 103, 104]

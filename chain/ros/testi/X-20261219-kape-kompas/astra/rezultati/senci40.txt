@@ -1,0 +1,9 @@
+Skupne točke 36 sekante skozi težišče 4
+Največji razširitvi 40 41 dodatki [36]
+Zamenjava [93, 102, 118, 128] v [94, 104, 117, 126] središče 141
+Ista označena meritev 85
+Ista urejena trojica 97
+Isti trije ostanki po modulu 3 121
+Skupne točke 31 sekante skozi težišče 10
+Največji razširitvi 40 42 dodatki [186, 228]
+En histogram, vsaj 68 afinih razredov

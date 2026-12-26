@@ -1,0 +1,9 @@
+108 histogramov 36 vrstic 18 minimum 347
+(108, 96, 57) M A mreže 800161 maksimum -1875320487923
+107 histogramov 486 vrstic 24 minimum 347
+(107, 96, 58) M A mreže 1077564 maksimum -148180387928
+(105, 98, 58) M D mreže 1646256 maksimum -36956363540
+(105, 98, 58) M D mreže 1646256 maksimum -198046138128
+Mrež s ponovitvami 5170237 maksimum -36956363540
+Splošnih prepovedi 120 od tega v C 116 preostane 20
+Največji preostali v C (106, 96, 59)

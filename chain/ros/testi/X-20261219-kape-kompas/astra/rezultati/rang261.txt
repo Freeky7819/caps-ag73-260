@@ -1,0 +1,45 @@
+(108, 98, 55) -1 mreže 111831 maksimum -9238471975187
+Oznaka -1 po cenah 2 od 2
+(108, 98, 55) 0 mreže 335494 maksimum -447056010803
+Oznaka 0 po cenah 2 od 2
+(108, 98, 55) 1 mreže 238884 maksimum -1336151873310
+Oznaka 1 po cenah 34 od 34
+(108, 98, 55) 2 mreže 238869 maksimum -1427659798251
+Oznaka 2 po cenah 34 od 34
+(108, 98, 55) 3 mreže 238880 maksimum -1239303314362
+Oznaka 3 po cenah 34 od 34
+(108, 98, 55) 4 mreže 716634 maksimum -494297043589
+(108, 98, 55) 4 mreže 716634 maksimum -328913923610
+Oznaka 4 po cenah 34 od 34
+Izključen v vseh smereh (108, 98, 55)
+(108, 97, 56) -1 mreže 118928 maksimum -5713849545256
+Oznaka -1 po cenah 2 od 2
+(108, 97, 56) 0 mreže 356734 maksimum -3194029813172
+Oznaka 0 po cenah 2 od 2
+(108, 97, 56) 1 mreže 253432 maksimum -399443418938
+(108, 97, 56) 1 mreže 253432 maksimum -1320272521068
+Oznaka 1 po cenah 34 od 34
+(108, 97, 56) 2 mreže 253382 maksimum -1007900618777
+Oznaka 2 po cenah 34 od 34
+(108, 97, 56) 3 mreže 253386 maksimum -503506229782
+Oznaka 3 po cenah 34 od 34
+(108, 97, 56) 4 mreže 760150 maksimum -81436341388
+Oznaka 4 po cenah 33 od 34
+Razširitev histograma 32, izbrisi 8 vektorjev na izbor 726 različnih histogramov 150
+(108, 97, 56) 4 mreže 515437 maksimum -210275745205
+Pokritih označenih histogramov 3
+(108, 97, 56) 4 mreže 515437 maksimum -334700909214
+Pokritih označenih histogramov 7
+(108, 97, 56) 4 mreže 515437 maksimum -181349938029
+Pokritih označenih histogramov 37
+(108, 97, 56) 4 mreže 515437 maksimum -586161017602
+Pokritih označenih histogramov 53
+(108, 97, 56) 4 mreže 515437 maksimum -107636505673
+Pokritih označenih histogramov 54
+(108, 97, 56) 4 mreže 515437 maksimum -142713169904
+Pokritih označenih histogramov 150
+Izključen v vseh smereh (108, 97, 56)
+Cen 20 mrež s ponovitvami 7939292 največja cena -81436341388
+Splošnih prepovedi 101 od tega znotraj C 97
+Ostane v C 39 največji profil (108, 96, 57)
+Ob PRVIK261 in DVA_PARA ostane za izbiro prvega 38

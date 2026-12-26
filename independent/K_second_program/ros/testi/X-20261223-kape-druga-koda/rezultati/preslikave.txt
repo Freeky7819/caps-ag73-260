@@ -1,0 +1,3 @@
+Šest razširitev in povrnitev ovojnice OK
+Izčrpna pot s središčem | 112/112 | vozlišča 6
+Izčrpna pot s prvim zadetkom | 112/112 | vozlišča 6

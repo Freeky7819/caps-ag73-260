@@ -1,0 +1,571 @@
+Pogojni sklep ob klasifikaciji in geometriji iz VERIGA261.md.
+--- izbor361 14
+Smeri 98 največ -17010 rang 1 z enico 67 -309499
+Modelov 6326 različnih histogramov 4467
+Označenih primerov na tabelo 1537218
+Spodnja vsota na vseh modelih in vektorjih 62
+Spodnja vsota na vseh modelih in vektorjih 61
+Spodnja vsota na vseh modelih in vektorjih 111
+Spodnja vsota na vseh modelih in vektorjih 74
+(40, 40, 21) brez izbire 56634 z izbiro 533 največ -36571269
+P 185 šestork
+(40, 39, 22) brez izbire 57790 z izbiro 314 največ -25689445
+(40, 38, 23) brez izbire 54457 z izbiro 16 največ -3684780
+QR 176 šestork
+Zveza 361 skupin 76
+OK
+--- popolni 7
+Sloji skozi središče in drugi dve velikosti [((22, 45, 45), 56), ((40, 36, 36), 308)]
+Vseh parov smer in zunanja točka 224588
+22 [(1, 12320), (11, 56)]
+36 [(1, 20160), (2, 25200), (3, 40320), (4, 20160), (5, 16128), (6, 5040), (10, 504)]
+40 [(1, 1120), (2, 5040), (3, 20160), (4, 20160), (5, 13104), (6, 2520), (10, 112), (20, 308)]
+45 [(5, 22176)]
+OK
+--- presek98 35
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+d 17 k 3 prag 3 obiskov 418 repov 0
+d 18 k 4 prag 4 obiskov 406 repov 0
+d 19 k 5 prag 6 obiskov 523 repov 0
+d 20 k 6 prag 5 obiskov 1116 repov 0
+d 21 k 7 prag 6 obiskov 2090 repov 0
+d 22 k 8 prag 6 obiskov 3662 repov 0
+d 23 k 9 prag 6 obiskov 5024 repov 0
+d 24 k 10 prag 5 obiskov 9778 repov 0
+d 25 k 11 prag 5 obiskov 18080 repov 0
+d 26 k 12 prag 4 obiskov 53959 repov 0
+d 27 k 13 prag 3 obiskov 267307 repov 0
+Baza 0 obiskov 241766 repov 8
+Baza 1 obiskov 245480 repov 0
+Baza 2 obiskov 248765 repov 0
+Baza 3 obiskov 222601 repov 0
+Baza 4 obiskov 259635 repov 0
+Baza 5 obiskov 219367 repov 0
+Baza 6 obiskov 230767 repov 0
+Baza 7 obiskov 240663 repov 0
+Baza 8 obiskov 261481 repov 0
+Baza 9 obiskov 252820 repov 0
+Baza 10 obiskov 192919 repov 0
+Baza 11 obiskov 139933 repov 0
+Baza 12 obiskov 242902 repov 0
+Baza 13 obiskov 241156 repov 0
+Baza 14 obiskov 282302 repov 70
+Baza 15 obiskov 195483 repov 0
+Baza 16 obiskov 159924 repov 0
+Baza 17 obiskov 94283 repov 156
+d 28 k 14 prag 1 obiskov 3972247 repov 234
+Popolni mali nivoji 56
+Pri preseku vsaj 84 ima 98-kapa zunaj največ 2
+V vsaj 56 smereh je najmanjši nivo velik največ 23
+--- center262 2
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+--- vrh262 48
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(112, 101, 49) A None cena 0 mrež 67753 maksimum -3541608
+(112, 100, 50) A None cena 0 mrež 72024 maksimum -673020
+(112, 99, 51) A None cena 0 mrež 77351 maksimum -9614763
+(112, 98, 52) A None cena 0 mrež 81300 maksimum -9621648
+(112, 97, 53) A None cena 0 mrež 86251 maksimum -7483209
+(112, 96, 54) A None cena 0 mrež 92190 maksimum -9517888
+(111, 101, 50) A None cena 0 mrež 137119 maksimum -7612106
+(111, 100, 51) A None cena 0 mrež 145565 maksimum -4058127
+(111, 99, 52) A None cena 0 mrež 156056 maksimum -8592182
+(111, 98, 53) A None cena 0 mrež 163747 maksimum -380142426
+(111, 97, 54) A None cena 0 mrež 173360 maksimum -4072740
+(111, 96, 55) A None cena 0 mrež 184831 maksimum -2226403
+(110, 101, 51) D None cena 0 mrež 269480 maksimum -8445527
+(110, 100, 52) A None cena 0 mrež 290945 maksimum -1140190
+(110, 99, 53) A None cena 0 mrež 311570 maksimum -7882294
+(110, 98, 54) A None cena 0 mrež 326475 maksimum -7975564
+(110, 97, 55) A None cena 0 mrež 345025 maksimum -4683135
+(110, 96, 56) A None cena 0 mrež 367098 maksimum -6316983
+(109, 101, 52) D None cena 0 mrež 406270 maksimum -4319659
+(109, 100, 53) A None cena 0 mrež 438301 maksimum -1588321
+(109, 99, 54) A None cena 0 mrež 468541 maksimum -3811307
+(109, 98, 55) A None cena 0 mrež 490020 maksimum -7529909
+(109, 97, 56) A None cena 0 mrež 516675 maksimum -671301
+(109, 96, 57) A None cena 0 mrež 548296 maksimum -8736861
+(108, 101, 53) D None cena 0 mrež 627785 maksimum -9319270
+(108, 100, 54) D None cena 0 mrež 672772 maksimum -9106806
+(108, 99, 55) D None cena 0 mrež 720230 maksimum -5696469
+(108, 98, 56) D None cena 0 mrež 753861 maksimum -9713630
+(108, 97, 57) A -1 cena 0 mrež 124632 maksimum -8514653
+(108, 97, 57) A 0 cena 0 mrež 372174 maksimum -7825181
+(108, 97, 57) A 1 cena 0 mrež 266174 maksimum -6203607
+  Pokritih histogramov 1 doslej skupaj 1 od 36
+(108, 97, 57) A 1 cena 1 mrež 266174 maksimum -3637169
+  Pokritih histogramov 1 doslej skupaj 2 od 36
+(108, 97, 57) A 1 cena 2 mrež 266174 maksimum -8038760
+  Pokritih histogramov 35 doslej skupaj 36 od 36
+(108, 97, 57) A 2 cena 0 mrež 265845 maksimum -4146274
+  Pokritih histogramov 3 doslej skupaj 3 od 36
+(108, 97, 57) A 2 cena 1 mrež 265845 maksimum -5485734
+  Pokritih histogramov 32 doslej skupaj 35 od 36
+(108, 97, 57) A 2 cena 2 mrež 265845 maksimum -5360341
+  Pokritih histogramov 2 doslej skupaj 36 od 36
+(108, 97, 57) A 3 cena 0 mrež 266376 maksimum -5285833
+(108, 97, 57) A 4 cena 0 mrež 796673 maksimum -4357820
+Izločenih prvih profilov 74 vej 34 cen 38 mrež po vejah 11082765 ocen 12146803 maksimum -671301
+Največji sloj v smeri z novega seznama ima največ 107
+--- vrh107 29
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+Samodejno odstranjeni nekritični pari 12
+  Skupni histogram, število in najnižja vsota 18 317
+(103, 103, 56) B B0 None mrež 1187075 maksimum -9465236
+(107, 101, 54) D None all mrež 850988 maksimum -1898702
+(107, 100, 55) D None all mrež 910769 maksimum -8638843
+(107, 99, 56) D 4 all mrež 973357 maksimum -3967501
+(107, 99, 56) D 0 all mrež 410880 maksimum -8372883
+(107, 99, 56) D 1 all mrež 331003 maksimum -3828406
+(107, 99, 56) D 2 all mrež 325560 maksimum -6771494
+(107, 99, 56) D 3 all mrež 325416 maksimum -6968115
+(107, 99, 56) D -1 all mrež 139834 maksimum -8323286
+(107, 98, 57) D 4 all mrež 1017008 maksimum -5752933
+(107, 98, 57) D 0 all mrež 429726 maksimum -6270410
+(107, 98, 57) D 1 all mrež 339580 maksimum -5183178
+(107, 98, 57) D 2 all mrež 339266 maksimum -6396745
+(107, 98, 57) D 3 all mrež 339122 maksimum -8339355
+(107, 97, 58) A 1 all mrež 357428 maksimum -4201238
+(107, 97, 58) A 2 all mrež 357420 maksimum -1811938
+(107, 97, 58) A 3 all mrež 357441 maksimum -8410535
+(107, 97, 58) A -1 all mrež 151221 maksimum -8209476
+(107, 98, 57) D -1 far mrež 143562 maksimum -5370355
+(107, 98, 57) D -1 near mrež 142155 maksimum -8539905
+(107, 97, 58) A 0 all mrež 453247 maksimum -5079327
+(107, 97, 58) A 4 all mrež 1071425 maksimum -6356097
+Pri vrhu 107 profilov 11 cen 21 mrež 9766408 maksimum -1811938
+Skupaj s pomožno vejo 22 mrež 10953483 maksimum -1811938
+Ob VRH262 ostane možnosti za prvo smer 47 največji še možni prvi člen 106
+--- dve102 13
+Velikost 103 histogramov 18 najmanjša vsota 372
+  Velikost 103 histogramov 18 najmanjša vsota 314
+(103, 103, 56) B B mrež 1674118 maksimum -663644
+  Velikost 103 histogramov 18 najmanjša vsota 288
+  Velikost 102 histogramov 816 najmanjša vsota 344
+(103, 102, 57) B B mrež 2068728 maksimum -3880311
+  Velikost 102 histogramov 816 najmanjša vsota 388
+(102, 102, 58) M B mrež 2608633 maksimum -5025545
+  Velikost 102 histogramov 816 najmanjša vsota 303
+  Velikost 102 histogramov 816 najmanjša vsota 346
+(102, 102, 58) B B mrež 2549451 maksimum -267564070
+Profilov 66 vej s cenami 4 mrež 8900930 maksimum -663644
+Pri vsaj 262 točkah je v vsaki smeri drugi največji nivo velik največ 101
+--- blizu101 30
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+  Velikost 101 histogramov 36253 najmanjša vsota 286
+(103, 101, 58) M B mrež 2599492 maksimum -4534549
+  Velikost 103 histogramov 18 najmanjša vsota 339
+(103, 101, 58) B M mrež 2510286 maksimum -6386496
+  Velikost 103 histogramov 18 najmanjša vsota 343
+  Velikost 101 histogramov 36253 najmanjša vsota 340
+(103, 101, 58) B B mrež 2487051 maksimum -1007068
+(102, 101, 59) M M mrež 3149286 maksimum -624686
+  Velikost 101 histogramov 36253 najmanjša vsota 363
+(102, 101, 59) M B mrež 3123405 maksimum -1899966
+  Velikost 102 histogramov 816 najmanjša vsota 325
+(102, 101, 59) B M mrež 3087684 maksimum -2942283
+  Velikost 102 histogramov 816 najmanjša vsota 345
+  Velikost 101 histogramov 36253 najmanjša vsota 354
+(102, 101, 59) B B mrež 3059179 maksimum -1708080
+  Velikost 101 histogramov 36253 najmanjša vsota 351
+(101, 101, 60) M B mrež 3632072 maksimum -5934478
+  Velikost 101 histogramov 36253 najmanjša vsota 335
+  Velikost 101 histogramov 36253 najmanjša vsota 371
+(101, 101, 60) B B mrež 3603252 maksimum -1142001
+(101, 101, 60) M M mrež 3501910 maksimum -3803805
+Profilov 12 vej s cenami 10 mrež 30753617 maksimum -624686
+Pri 262 točkah in drugem nivoju velikosti 101 je vsaj en od obeh velikih nivojev oddaljen.
+--- vrh106 38
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(106, 101, 55) D 4 all mrež 1157516 maksimum -1264673
+(106, 101, 55) D 0 all mrež 511617 maksimum -3775026
+(106, 101, 55) D 1 all mrež 385861 maksimum -3872799
+(106, 101, 55) D 2 all mrež 385825 maksimum -1658000
+(106, 101, 55) D 3 all mrež 385839 maksimum -4637292
+(106, 101, 55) D -1 all mrež 170542 maksimum -51563158
+(106, 100, 56) D 4 all mrež 1236680 maksimum -3034946
+(106, 100, 56) D 0 all mrež 546948 maksimum -7714402
+(106, 100, 56) D 1 all mrež 412350 maksimum -3824309
+(106, 100, 56) D 2 all mrež 412236 maksimum -7594571
+(106, 100, 56) D 3 all mrež 412238 maksimum -8259588
+(106, 100, 56) D -1 all mrež 182364 maksimum -9399374
+(106, 99, 57) D 4 all mrež 1319134 maksimum -8010916
+(106, 99, 57) D 0 all mrež 583810 maksimum -6474049
+(106, 99, 57) D 1 all mrež 448757 maksimum -7894313
+(106, 99, 57) D 2 all mrež 441325 maksimum -2423670
+(106, 99, 57) D 3 all mrež 441603 maksimum -6136635
+(106, 99, 57) D -1 all mrež 198787 maksimum -8072781
+(105, 101, 56) M D None mrež 1462271 maksimum -2111139
+(104, 101, 57) M D None mrež 1848920 maksimum -5808358
+(106, 98, 58) D 0 all mrež 608913 maksimum -7303385
+(106, 98, 58) D 1 all mrež 458358 maksimum -6502314
+(106, 98, 58) D 2 all mrež 458338 maksimum -6575957
+(106, 98, 58) D 3 all mrež 458338 maksimum -8278877
+(106, 98, 58) D -1 all mrež 202980 maksimum -358441863
+(106, 97, 59) A -1 all mrež 213512 maksimum -31608288
+(106, 98, 58) D 4 all mrež 1371757 maksimum -4360501
+(106, 97, 59) A 4 all mrež 1440861 maksimum -3138169
+(106, 97, 59) A 0 all mrež 638453 maksimum -3169674
+(106, 97, 59) A 1 all mrež 480392 maksimum -923543
+(106, 97, 59) A 2 all mrež 480287 maksimum -3706584
+(106, 97, 59) A 3 all mrež 480285 maksimum -5960891
+Vrh 106, profilov 10 pomožnih 2 vej 32 mrež 20237097 maksimum -923543
+Ob VRH107 in DVE102 je še možnih 25 prvih profilov
+[(105, 100, 57), (105, 99, 58), (105, 98, 59), (105, 97, 60), (104, 100, 58), (104, 99, 59), (104, 98, 60), (104, 97, 61), (103, 101, 58), (103, 100, 59), (103, 99, 60), (103, 98, 61), (103, 97, 62), (102, 101, 59), (102, 100, 60), (102, 99, 61), (102, 98, 62), (101, 101, 60), (101, 100, 61), (101, 99, 62), (101, 98, 63), (100, 100, 62), (100, 99, 63), (100, 98, 64), (99, 99, 64)]
+Največji prvi člen na seznamu 105
+--- mesani101 20
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+  Skupni histogram, število in najnižja vsota 18 363
+(103, 101, 58) B D None mrež 2138208 maksimum -6863734
+(103, 101, 58) M D None mrež 2223901 maksimum -2952097
+  Skupni histogram, število in najnižja vsota 816 331
+(102, 101, 59) B D None mrež 2635022 maksimum -2921016
+(102, 101, 59) M D None mrež 2674649 maksimum -5967066
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+  Skupni histogram, število in najnižja vsota 36253 3
+(101, 101, 60) B D None mrež 3101076 maksimum -3736138
+(101, 101, 60) M D None mrež 3106735 maksimum -6861881
+Vej 6 mrež 15879591 maksimum -2921016
+Ob VRH106 in BLIZU101 je pri prisotnem profilu s seznama in b=101 mogoč le (101, 101, 60) z dvema oddaljenima rezoma.
+--- vrh105 29
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(105, 100, 57) D None all mrež 1554519 maksimum -4788161
+(105, 99, 58) M B0 None mrež 1469981 maksimum -517789
+(105, 99, 58) D 4 all mrež 1652711 maksimum -9014606
+(105, 99, 58) D 0 all mrež 678284 maksimum -6145821
+(105, 99, 58) D 1 all mrež 562319 maksimum -9246310
+(105, 99, 58) D 2 all mrež 552390 maksimum -8647671
+(105, 99, 58) D 3 all mrež 553114 maksimum -9718295
+(105, 99, 58) D -1 all mrež 231132 maksimum -5842727
+(104, 100, 58) M D None mrež 1951580 maksimum -8123648
+(104, 100, 58) M B0 None mrež 1619573 maksimum -624865
+(105, 98, 59) M M None mrež 2654056 maksimum -4277986
+(105, 98, 59) D 0 all mrež 705519 maksimum -4461242
+(105, 98, 59) D 1 all mrež 572208 maksimum -4130827
+(105, 98, 59) D 3 all mrež 572501 maksimum -6369217
+(105, 98, 59) D -1 all mrež 235292 maksimum -3323283
+(105, 98, 59) D 4 all mrež 1709924 maksimum -6166597
+(105, 98, 59) D 2 all mrež 570011 maksimum -4823649
+(105, 97, 60) A 0 all mrež 739776 maksimum -5747502
+(105, 97, 60) A -1 all mrež 247651 maksimum -3961704
+(105, 97, 60) A 4 all mrež 1786243 maksimum -1719876
+(105, 97, 60) A 1 all mrež 597476 maksimum -5150194
+(105, 97, 60) A 2 all mrež 596783 maksimum -7478212
+(105, 97, 60) A 3 all mrež 598068 maksimum -1142649
+Vrh 105 in dodatna (104, 100, 58) vej 23 mrež 22411111 maksimum -517789
+Ob MESANI101 še 18 možnosti za prvo smer
+[(104, 99, 59), (104, 98, 60), (104, 97, 61), (103, 100, 59), (103, 99, 60), (103, 98, 61), (103, 97, 62), (102, 100, 60), (102, 99, 61), (102, 98, 62), (101, 101, 60), (101, 100, 61), (101, 99, 62), (101, 98, 63), (100, 100, 62), (100, 99, 63), (100, 98, 64), (99, 99, 64)]
+Največji prvi člen na seznamu 104
+--- vrh104 31
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(103, 100, 59) M D None mrež 2335360 maksimum -8295345
+(103, 100, 59) M B0 None mrež 1931185 maksimum -2869000
+(103, 100, 59) M M None mrež 3018922 maksimum -2055562
+  Skupni histogram, število in najnižja vsota 18 334
+(103, 100, 59) B D None mrež 2252616 maksimum -7047989
+  Skupni histogram, število in najnižja vsota 18 348
+(103, 100, 59) B B0 None mrež 1858938 maksimum -6275725
+  Skupni histogram, število in najnižja vsota 18 20
+(103, 100, 59) B M None mrež 2899465 maksimum -1381246
+(104, 99, 59) M B0 None mrež 1829146 maksimum -3592821
+(104, 99, 59) M M None mrež 2902397 maksimum -2065544
+(104, 99, 59) D None all mrež 2061354 maksimum -430801
+(104, 98, 60) M M None mrež 3301222 maksimum -5789420
+(104, 98, 60) D 4 all mrež 2132583 maksimum -5986078
+(104, 98, 60) D 0 all mrež 865452 maksimum -5048650
+(104, 98, 60) D 1 all mrež 711917 maksimum -4749007
+(104, 98, 60) D 2 all mrež 711246 maksimum -2972576
+(104, 98, 60) D 3 all mrež 711067 maksimum -90989
+(104, 98, 60) D -1 all mrež 289033 maksimum -5095693
+(104, 97, 61) A 0 all mrež 903440 maksimum -3975636
+(104, 97, 61) A 1 all mrež 741338 maksimum -9620050
+(104, 97, 61) A 3 all mrež 741293 maksimum -7500681
+(104, 97, 61) A -1 all mrež 301267 maksimum -4824536
+(104, 97, 61) A 4 all mrež 2218074 maksimum -7178330
+(104, 97, 61) A 2 all mrež 739845 maksimum -7371427
+Vrh 104 in dodatna (103, 100, 59) vej 22 mrež 35457160 maksimum -90989
+Ob VRH105 še 14 možnosti za prvo smer
+[(103, 99, 60), (103, 98, 61), (103, 97, 62), (102, 100, 60), (102, 99, 61), (102, 98, 62), (101, 101, 60), (101, 100, 61), (101, 99, 62), (101, 98, 63), (100, 100, 62), (100, 99, 63), (100, 98, 64), (99, 99, 64)]
+Največji prvi člen na seznamu 103
+--- oba103 41
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(103, 99, 60) M M None mrež 3448026 maksimum -3508385
+(103, 99, 60) M B0 None mrež 2166986 maksimum -4847052
+  Skupni histogram, število in najnižja vsota 18 322
+(103, 99, 60) B M None mrež 3320258 maksimum -3489241
+  Skupni histogram, število in najnižja vsota 18 320
+(103, 99, 60) B B0 None mrež 2092283 maksimum -1356858
+(102, 100, 60) M M None mrež 3589673 maksimum -4371587
+(102, 100, 60) M B0 None mrež 2288328 maksimum -1210658
+  Skupni histogram, število in najnižja vsota 816 349
+(102, 100, 60) B M None mrež 3521584 maksimum -1574467
+  Skupni histogram, število in najnižja vsota 816 323
+(102, 100, 60) B B0 None mrež 2249215 maksimum -2360285
+(103, 98, 61) M M None mrež 3917558 maksimum -2309917
+  Skupni histogram, število in najnižja vsota 18 319
+(103, 98, 61) B M None mrež 3781229 maksimum -5513998
+(102, 99, 61) M M None mrež 4117910 maksimum -258300341
+(102, 99, 61) M B0 None mrež 2584355 maksimum -5605760
+  Skupni histogram, število in najnižja vsota 816 356
+(102, 99, 61) B M None mrež 4044836 maksimum -4930873
+  Skupni histogram, število in najnižja vsota 816 332
+(102, 99, 61) B B0 None mrež 2543731 maksimum -4469236
+  Skupni histogram, število in najnižja vsota 816 0
+(102, 98, 62) B M None mrež 4596298 maksimum -35476157
+  Skupni histogram, število in najnižja vsota 18 32
+(103, 99, 60) B D None mrež 2367516 maksimum -8158074
+  Skupni histogram, število in najnižja vsota 816 19
+(102, 100, 60) B D None mrež 2739588 maksimum -3587416
+  Skupni histogram, število in najnižja vsota 18 357
+(103, 98, 61) B D None mrež 2451836 maksimum -6563209
+  Skupni histogram, število in najnižja vsota 816 322
+(102, 99, 61) B D None mrež 2892856 maksimum -6784310
+  Skupni histogram, število in najnižja vsota 816 352
+(102, 98, 62) B D None mrež 2987188 maksimum -6031400
+  Skupni histogram, število in najnižja vsota 18 47
+(103, 97, 62) B A None mrež 2561483 maksimum -8673614
+(102, 98, 62) M M oba histograma, mrež 4673776 maksimum -112266
+Vej 22 mrež 68936513 maksimum -112266
+Ob VRH104 ostane pri naslednjih profilih le X v M in Y v D oziroma pri 97 poljuben Y
+[(103, 99, 60), (103, 98, 61), (103, 97, 62), (102, 100, 60), (102, 99, 61), (102, 98, 62)]
+--- stiri103 19
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(103, 99, 60) D None all mrež 2449452 maksimum -2038491
+(102, 100, 60) D None all mrež 2777886 maksimum -2020769
+(103, 98, 61) D 4 all mrež 2531590 maksimum -7053659
+(103, 98, 61) D 0 all mrež 1018597 maksimum -5178187
+(103, 98, 61) D 1 all mrež 843866 maksimum -7828357
+(103, 98, 61) D 2 all mrež 843858 maksimum -4892254
+(103, 98, 61) D 3 all mrež 843850 maksimum -7232064
+(103, 98, 61) D -1 all mrež 339527 maksimum -3343035
+(102, 99, 61) D 4 all mrež 2932076 maksimum -3129405
+(102, 99, 61) D 0 all mrež 1162434 maksimum -6873297
+(102, 99, 61) D 1 all mrež 998627 maksimum -8533639
+(102, 99, 61) D 2 all mrež 979628 maksimum -1262655
+(102, 99, 61) D 3 all mrež 980752 maksimum -6150549
+(102, 99, 61) D -1 all mrež 396455 maksimum -4084057
+Štirje dodatni profili, vej 14 mrež 19098598 maksimum -1262655
+Ob OBA103 še 10 možnosti za prvo smer
+[(103, 97, 62), (102, 98, 62), (101, 101, 60), (101, 100, 61), (101, 99, 62), (101, 98, 63), (100, 100, 62), (100, 99, 63), (100, 98, 64), (99, 99, 64)]
+--- nekrit262 16
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(112, 95, 55) M A None mrež 93907 maksimum -9663031
+(111, 95, 56) M A None mrež 187626 maksimum -778394941
+(110, 95, 57) M A None mrež 370981 maksimum -281885309
+(109, 95, 58) M A None mrež 552134 maksimum -3877164
+(108, 96, 58) M A None mrež 818465 maksimum -2113761
+(108, 95, 59) M A None mrež 845138 maksimum -1506755
+(107, 96, 59) M A None mrež 1095841 maksimum -3953576
+(107, 95, 60) M A None mrež 1128888 maksimum -168546
+(106, 96, 60) M A None mrež 1472220 maksimum -2470812
+(106, 95, 61) M A None mrež 1513195 maksimum -8626748
+(105, 96, 61) M A None mrež 1831164 maksimum -753582
+Dodatnih izločitev 11 mrež 9909559 maksimum -168546
+Pri prvem nivoju vsaj 105 je v poljubni smeri drugi velik do 95
+Pri prvem nivoju vsaj 106 je v poljubni smeri drugi velik do 94
+--- rob104 17
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(105, 95, 62) A 4 all mrež 1877129 maksimum -1456109
+(105, 95, 62) A 0 all mrež 774660 maksimum -1368603
+(105, 95, 62) A 1 all mrež 625748 maksimum -65862
+(105, 95, 62) A 2 all mrež 625715 maksimum -9514884
+(105, 95, 62) A 3 all mrež 626623 maksimum -6437674
+(105, 95, 62) A -1 all mrež 258539 maksimum -623683711
+(104, 96, 62) A 4 all mrež 2274619 maksimum -1857409
+(104, 96, 62) A 0 all mrež 925138 maksimum -1134597
+(104, 96, 62) A 1 all mrež 772682 maksimum -2135827
+(104, 96, 62) A 2 all mrež 760421 maksimum -3495462
+(104, 96, 62) A 3 all mrež 759941 maksimum -6091988
+(104, 96, 62) A -1 all mrež 314521 maksimum -7037176
+Dodatnih izločitev 2 mrež 10595736 maksimum -65862
+Pri prvem nivoju vsaj 104 je v poljubni smeri drugi velik do 95
+Pri prvem nivoju vsaj 105 je v poljubni smeri drugi velik do 94
+--- vez98 30
+Popolni nivoji 1092 [(22, 56), (36, 616), (40, 308), (45, 112)]
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(102, 98, 62) D 4 far mrež 2917999 maksimum -766267
+(102, 98, 62) D 0 far mrež 1158727 maksimum -2888434
+(102, 98, 62) D 0 near mrež 1144977 maksimum -8049350
+(102, 98, 62) D 1 far mrež 972638 maksimum -7366703
+(102, 98, 62) D 1 near mrež 960479 maksimum -6239226
+(102, 98, 62) D 2 far mrež 972747 maksimum -8136292
+(102, 98, 62) D 2 near mrež 960586 maksimum -8964995
+(102, 98, 62) D 3 far mrež 972184 maksimum -4761089
+(102, 98, 62) D -1 far mrež 386099 maksimum -4990456
+(102, 98, 62) D -1 near mrež 381514 maksimum -1618839
+(102, 98, 62) D 4 near1 mrež 2881501 maksimum -3237308
+(102, 98, 62) D 3 near2 mrež 946207 maksimum -6858799
+(104, 95, 63) A -1 all mrež 311001 maksimum -6113360
+(104, 95, 63) A 0 all mrež 931604 maksimum -1066054
+(104, 95, 63) A 1 all mrež 763671 maksimum -5449476
+(104, 95, 63) A 2 all mrež 763316 maksimum -6186057
+(104, 95, 63) A 3 all mrež 763035 maksimum -3402685
+(104, 95, 63) A 4 all mrež 2288623 maksimum -1136885
+(106, 94, 62) A -1 all mrež 225393 maksimum -3992977
+(106, 94, 62) A 0 all mrež 676198 maksimum -7758458
+(106, 94, 62) A 1 all mrež 508254 maksimum -2919417
+(106, 94, 62) A 2 all mrež 508241 maksimum -4419035
+(106, 94, 62) A 3 all mrež 508222 maksimum -7861152
+(106, 94, 62) A 4 all mrež 1524736 maksimum -4951004
+Trije profili, vej 24 mrež 24427952 maksimum -766267
+Ob STIRI103 in ROB104 še 9 možnosti za prvo smer
+[(103, 97, 62), (101, 101, 60), (101, 100, 61), (101, 99, 62), (101, 98, 63), (100, 100, 62), (100, 99, 63), (100, 98, 64), (99, 99, 64)]
+--- plast94 25
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(112, 94, 56) M A None mrež 94899 maksimum -1892350
+(112, 93, 57) M A None mrež 99620 maksimum -9272264
+(112, 92, 58) M A None mrež 102554 maksimum -9251372
+(111, 94, 57) M A None mrež 188839 maksimum -3968006
+(111, 93, 58) M A None mrež 197651 maksimum -5663591
+(111, 92, 59) M A None mrež 202948 maksimum -5187001
+(110, 94, 58) M A None mrež 371371 maksimum -205433844
+(110, 93, 59) M A None mrež 387681 maksimum -2743072
+(110, 92, 60) M A None mrež 397022 maksimum -604607582
+(109, 94, 59) M A None mrež 549528 maksimum -2215413
+(109, 93, 60) M A None mrež 572092 maksimum -7546597
+(109, 92, 61) M A None mrež 584420 maksimum -235363762
+(108, 94, 60) M A None mrež 834784 maksimum -2612328
+(108, 93, 61) M A None mrež 867264 maksimum -1392952
+(108, 92, 62) M A None mrež 884139 maksimum -5343726
+(107, 94, 61) M A None mrež 1106719 maksimum -1327354
+(107, 93, 62) M A None mrež 1146933 maksimum -595018
+Dodatnih izločitev 17 mrež 8588464 maksimum -595018
+Skupaj prepovedanih profilov 155
+Za a vsaj 104 je v poljubni smeri b največ 94
+Za a vsaj 106 je v poljubni smeri b največ 93
+Za a vsaj 107 je v poljubni smeri b največ 92
+Za a vsaj 108 je v poljubni smeri b največ 91
+--- jedro97 10
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(103, 97, 62) A -1 all mrež 337488 maksimum -9018100
+(103, 97, 62) A 0 all mrež 1012457 maksimum -1092046
+(103, 97, 62) A 2 all mrež 838447 maksimum -7881454
+(103, 97, 62) A 3 all mrež 838428 maksimum -1554801
+(103, 97, 62) A 1 all mrež 838505 maksimum -1703379
+(103, 97, 62) A 4 en mrež 2510963 maksimum -3059665
+Vej 6 mrež 6376288 maksimum -1092046
+(103, 97, 62) zahteva neodvisna U,V in v Y dva vzporedna nivoja z vsaj 42 točkami.
+--- dvojni97 8
+Možni pari dveh smeri z drugim nivojem 42+ [((43, 42, 12), (42, 42, 13)), ((42, 42, 13), (43, 42, 12)), ((42, 42, 13), (42, 42, 13))]
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(103, 97, 62) A 4 few mrež 2471812 maksimum -7500356
+(103, 97, 62) A 4 many mrež 2469567 maksimum -1659132
+Vej 2 mrež 4941379 maksimum -1659132
+Ob JEDRO97 in PLAST94 izločeno (103, 97, 62)
+Ostanejo [(101, 101, 60), (101, 100, 61), (101, 99, 62), (101, 98, 63), (100, 100, 62), (100, 99, 63), (100, 98, 64), (99, 99, 64)]
+--- pogoj100 25
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(101, 100, 61) M M None mrež 4049044 maksimum -2723543
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+  Skupni histogram, število in najnižja vsota 36253 6
+(101, 100, 61) B M None mrež 4014183 maksimum -5201529
+(101, 100, 61) M B0 None mrež 2561321 maksimum -9271217
+  Skupni histogram, število in najnižja vsota 36253 267
+(101, 100, 61) B B0 None mrež 2543753 maksimum -4870112
+  Skupni histogram, število in najnižja vsota 36253 8
+(101, 100, 61) B D None mrež 3108494 maksimum -3121660
+(101, 100, 61) D 4 all mrež 3028684 maksimum -894210806
+(101, 100, 61) D 1 all mrež 1009526 maksimum -2223472
+(101, 100, 61) D 2 all mrež 1010704 maksimum -9030307
+(101, 100, 61) D 3 all mrež 1009604 maksimum -2561560
+(101, 100, 61) D 0 all mrež 1165196 maksimum -6028216
+(101, 100, 61) D -1 all mrež 388782 maksimum -5460098
+Vej 11 mrež 23889291 maksimum -2223472
+Ob DVOJNI97 ima pri (101, 100, 61) X nujno vse preseke s 112-kapami do 83.
+--- prvi101 27
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+(101, 99, 62) M M None mrež 4500648 maksimum -114778057981
+(101, 99, 62) M B0 None mrež 2787831 maksimum -43771607991
+Zunanji predstavnik 1 orbita 504 stabilizator 160
+Zunanji predstavnik 13 orbita 112 stabilizator 720
+103 1 razredov 10 dolžine orbit [(32, 2), (80, 4), (160, 4)]
+102 1 razredov 655 dolžine orbit [(32, 4), (40, 4), (80, 56), (160, 591)]
+103 13 razredov 8 dolžine orbit [(12, 2), (40, 1), (120, 2), (180, 2), (360, 1)]
+102 13 razredov 198 dolžine orbit [(20, 1), (40, 2), (72, 4), (120, 10), (180, 3), (360, 86), (720, 92)]
+Skupaj afinih razredov s točno enim dodatkom Counter({102: 853, 103: 18})
+  Skupni histogram, število in najnižja vsota 36253 187
+(101, 99, 62) B M None mrež 4463683 maksimum -271939702570
+  Skupni histogram, število in najnižja vsota 36253 288
+(101, 99, 62) B B0 None mrež 2769702 maksimum -165297311650
+  Skupni histogram, število in najnižja vsota 36253 20
+(101, 99, 62) B D None mrež 3163769 maksimum -78132405280
+  Skupni histogram, število in najnižja vsota 36253 268
+(101, 98, 63) B M None mrež 5028174 maksimum -72915433806
+(101, 99, 62) M D None mrež 3163717 maksimum -83764664526
+(101, 98, 63) M A None mrež 3218179 maksimum -49055304262
+  Skupni histogram, število in najnižja vsota 36253 8
+(101, 98, 63) B A None mrež 3235157 maksimum -48408575596
+Vej 9 mrež 32330860 maksimum -43771607991
+Ob vsakem G z bližnjim X ostane le M,D in nujno obstaja E.
+Pri L z bližnjim X obstaja E ali F. Pri B je nujna E in Y ni v 112.
+Ob vhodih PRVI101 mora biti X pri vsaki prvi G ali L oddaljen.
+--- kratek_rob 24
+(99, 99, 64) mreže 2922141
+NA 1 2416415 -4655143
+DD 1 2917452 -211314
+Skupaj po vejah 5333867 maksimum -211314
+(100, 98, 64) mreže 2921353
+AA 1 2921353 -3186405
+Skupaj po vejah 2921353 maksimum -3186405
+(100, 99, 63) mreže 2945097
+NN 1 1965424 -1389522
+ND 1 2276475 -2803433
+DN 1 2416199 -761136
+DD 1 2894120 -3176975
+DD 2 40282 -5347854
+DD 3 110 -5353297
+Skupaj po vejah 9592610 maksimum -761136
+(100, 100, 62) mreže 2887052
+NN 1 1783346 -628983
+ND 1 2205970 -2419207
+DD 1 2853321 -4290190
+DD 2 18719 -4854476
+DD 3 57 -220540053810
+Skupaj po vejah 6861413 maksimum -628983
+Vse mreže 11675643
+OK
+Kritičnih prej 133 po spremembi 132 odpade (108, 96, 58) cena 17301924
+Najnižja strogo pozitivna cena 17301924
+Enaki množici C in B na obeh straneh. 132 156
+Preostali profili [(101, 101, 60), (101, 100, 61), (101, 99, 62), (101, 98, 63), (100, 100, 62), (100, 99, 63), (100, 98, 64), (99, 99, 64)]
+Ista izbira 361, skupin 76 blokov 15666
+E, F, G, L kot prve zahtevajo oddaljeno 101-kapo, izključeno s STIKPQR.
+K, J, I, H kot prve odpadejo s KRATEK_ROB.
+Neobravnavanih prvih profilov 0
+Ob vhodih VERIGA261.md je a(7) <= 261

@@ -1,0 +1,17 @@
+n modeli histogrami popolne razširitve_za_eno
+40 6326 - 4146 9339
+41 278 44 40 946
+42 30 4 1 87
+43 4 1 0 8
+44 1 1 0 1
+45 1 1 1 0
+Preverjenih afinih preslikav 10381
+Velikosti maksimalnih razširitev pri 40 [((40,), 4146), ((41,), 359), ((41, 41), 30), ((41, 45), 13), ((42,), 16), ((45,), 1762)]
+n afini_razredi velikost_edine_maksimalne_razširitve_in_število_razredov
+41 258 [(41, 20), (42, 2), (45, 236)]
+42 30 [(42, 1), (45, 29)]
+43 4 [(45, 4)]
+44 1 [(45, 1)]
+45 1 [(45, 1)]
+Ob popolnosti MODELI40 je a(5) = 45
+Vse 42–45 so v sliki P ali afino enake Δ.

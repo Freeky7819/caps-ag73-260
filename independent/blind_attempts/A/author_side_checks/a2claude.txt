@@ -1,0 +1,73 @@
+|G|=80640 tipov neurejenih parov 21
+(vrstica za a=2 odstranjena: program podpira a>=3; vrednosti tau za pare so spodaj pri tipih)
+|G|=80640 tipov neurejenih parov 21
+KONEC a=3 L=18: najdenih predstavnikov 3, vozlisc 3, 0.0 s
+vseh mnozic 36960; stetje na 28 parih okna: 18
+|G|=80640 tipov neurejenih parov 21
+KONEC a=4 L=19: najdenih predstavnikov 2, vozlisc 10, 0.0 s
+vseh mnozic 16800; stetje na 28 parih okna: 14
+|G|=80640 tipov neurejenih parov 21
+KONEC a=5 L=23: najdenih predstavnikov 46, vozlisc 1200, 0.2 s
+vseh mnozic 270144; stetje na 28 parih okna: 918
+|G|=80640 tipov neurejenih parov 21
+KONEC a=6 L=24: najdenih predstavnikov 42, vozlisc 4789, 0.4 s
+vseh mnozic 70560; stetje na 28 parih okna: 210
+|G|=80640 tipov neurejenih parov 21
+KONEC a=7 L=24: najdenih predstavnikov 20, vozlisc 4430, 0.4 s
+vseh mnozic 20160; stetje na 28 parih okna: 84
+|G|=80640 tipov neurejenih parov 21
+KONEC a=8 L=24: najdenih predstavnikov 4, vozlisc 4121, 0.4 s
+vseh mnozic 2520; stetje na 28 parih okna: 14
+|G|=80640 tipov neurejenih parov 21
+KONEC a=9 L=24: najdenih predstavnikov 0, vozlisc 3876, 0.4 s
+|G|=80640 tipov neurejenih parov 21
+KONEC a=10 L=24: najdenih predstavnikov 0, vozlisc 3669, 0.4 s
+|G|=80640 tipov neurejenih parov 21
+KONEC a=11 L=25: najdenih predstavnikov 0, vozlisc 14343, 1.4 s
+|G|=80640 tipov neurejenih parov 21
+KONEC a=12 L=26: najdenih predstavnikov 0, vozlisc 40123, 6.8 s
+|G|=80640 tipov neurejenih parov 21
+KONEC a=13 L=27: najdenih predstavnikov 0, vozlisc 119129, 20.7 s
+KONEC a=3 L=20: najdenih predstavnikov 49, vozlisc 49, 0.0 s
+vseh mnozic 1710240; stetje na 28 parih okna: 675
+KONEC a=12 L=28: najdenih predstavnikov 10, vozlisc 541639, 60.7 s
+|G|=80640 tipov neurejenih parov 21
+tip 0 (tau 16, velikost 2520) koncan, 18 s, vozlisc 107387, najdenih 0
+tip 1 (tau 16, velikost 4032) koncan, 25 s, vozlisc 158213, najdenih 0
+tip 2 (tau 16, velikost 5040) koncan, 33 s, vozlisc 229371, najdenih 0
+tip 3 (tau 16, velikost 5040) koncan, 47 s, vozlisc 356674, najdenih 0
+tip 4 (tau 16, velikost 8064) koncan, 51 s, vozlisc 395103, najdenih 0
+tip 5 (tau 16, velikost 10080) koncan, 59 s, vozlisc 476638, najdenih 0
+tip 6 (tau 16, velikost 10080) koncan, 61 s, vozlisc 492481, najdenih 0
+tip 7 (tau 16, velikost 10080) koncan, 62 s, vozlisc 503584, najdenih 0
+tip 8 (tau 16, velikost 20160) koncan, 63 s, vozlisc 514095, najdenih 0
+tip 9 (tau 17, velikost 20160) koncan, 63 s, vozlisc 515129, najdenih 0
+tip 10 (tau 17, velikost 40320) koncan, 63 s, vozlisc 515521, najdenih 0
+tip 12 (tau 18, velikost 10080) koncan, 63 s, vozlisc 515539, najdenih 0
+tip 11 (tau 18, velikost 5040) koncan, 63 s, vozlisc 515539, najdenih 0
+tip 13 (tau 18, velikost 10080) koncan, 63 s, vozlisc 515548, najdenih 0
+tip 14 (tau 20, velikost 56) koncan, 63 s, vozlisc 515548, najdenih 0
+tip 17 (tau 20, velikost 4032) koncan, 63 s, vozlisc 515548, najdenih 0
+tip 20 (tau 20, velikost 10080) koncan, 63 s, vozlisc 515548, najdenih 0
+tip 15 (tau 20, velikost 252) koncan, 63 s, vozlisc 515548, najdenih 0
+KONEC a=13 L=28: najdenih predstavnikov 0, vozlisc 515548, 62.9 s
+|G|=80640 tipov neurejenih parov 21
+tip 0 (tau 16, velikost 2520) koncan, 13 s, vozlisc 103450, najdenih 0
+tip 1 (tau 16, velikost 4032) koncan, 21 s, vozlisc 152168, najdenih 0
+tip 2 (tau 16, velikost 5040) koncan, 30 s, vozlisc 220283, najdenih 0
+tip 3 (tau 16, velikost 5040) koncan, 44 s, vozlisc 341257, najdenih 0
+tip 4 (tau 16, velikost 8064) koncan, 48 s, vozlisc 377859, najdenih 0
+tip 5 (tau 16, velikost 10080) koncan, 57 s, vozlisc 455054, najdenih 0
+tip 6 (tau 16, velikost 10080) koncan, 59 s, vozlisc 470084, najdenih 0
+tip 7 (tau 16, velikost 10080) koncan, 60 s, vozlisc 480585, najdenih 0
+tip 8 (tau 16, velikost 20160) koncan, 61 s, vozlisc 490565, najdenih 0
+tip 9 (tau 17, velikost 20160) koncan, 61 s, vozlisc 491557, najdenih 0
+tip 10 (tau 17, velikost 40320) koncan, 61 s, vozlisc 491917, najdenih 0
+tip 11 (tau 18, velikost 5040) koncan, 61 s, vozlisc 491928, najdenih 0
+tip 12 (tau 18, velikost 10080) koncan, 61 s, vozlisc 491935, najdenih 0
+tip 13 (tau 18, velikost 10080) koncan, 61 s, vozlisc 491944, najdenih 0
+tip 15 (tau 20, velikost 252) koncan, 61 s, vozlisc 491944, najdenih 0
+tip 17 (tau 20, velikost 4032) koncan, 61 s, vozlisc 491944, najdenih 0
+tip 20 (tau 20, velikost 10080) koncan, 61 s, vozlisc 491944, najdenih 0
+tip 14 (tau 20, velikost 56) koncan, 61 s, vozlisc 491944, najdenih 0
+KONEC a=14 L=28: najdenih predstavnikov 0, vozlisc 491944, 61.3 s
