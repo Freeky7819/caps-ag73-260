@@ -4,7 +4,7 @@
 
 **Claim.** Every cap in AG(7,3) = F₃⁷ (a set with no three distinct points summing to zero) has at most 260 points. With the Calderbank–Fishburn construction, 236 ≤ a(7) ≤ 260. This improves our earlier bound [263](https://github.com/Freeky7819/caps-ag73-263).
 
-**Paper:** [`paper/caps260.pdf`](paper/caps260.pdf) (source `paper/caps260.tex`); preprint on Zenodo, DOI [10.5281/zenodo.25661337](https://doi.org/10.5281/zenodo.25661337).
+**Paper:** [`paper/caps260.pdf`](paper/caps260.pdf) (source `paper/caps260.tex`); preprint on Zenodo, DOI [10.5281/zenodo.25661336](https://doi.org/10.5281/zenodo.25661336) (all versions).
 
 ## The argument in four lines
 
